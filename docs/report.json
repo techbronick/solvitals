@@ -1,11 +1,11 @@
 {
-  "captured_at": "2026-11-28 20:23:37",
+  "captured_at": "2026-11-29 01:26:23",
   "generator": "solvitals/1.0.0",
   "chain": {
     "slot_timing": {
-      "measured_slot_time_secs": 0.215,
+      "measured_slot_time_secs": 0.2122,
       "target_slot_time_secs": 0.4,
-      "deviation_from_target_pct": -46.25,
+      "deviation_from_target_pct": -46.95,
       "slots_spanned": 5000,
       "method": "getBlockTime"
     },
@@ -13,31 +13,31 @@
       "status": "ok"
     },
     "performance": {
-      "tps_total": 2274.9,
-      "tps_non_vote": 2274.9,
+      "tps_total": 1346.39,
+      "tps_non_vote": 1346.39,
       "vote_share_pct": 0.0,
-      "avg_slot_time_secs": 0.2152,
-      "latest_sample_slot": 475086585,
+      "avg_slot_time_secs": 0.2117,
+      "latest_sample_slot": 475171754,
       "samples_used": 5,
-      "block_height": 453099105,
-      "current_slot": 475086689
+      "block_height": 453184158,
+      "current_slot": 475171778
     },
     "epoch": {
       "epoch": 1099,
-      "slot_index": 318690,
+      "slot_index": 403778,
       "slots_in_epoch": 432000,
-      "progress_pct": 73.77,
-      "eta_hours": 6.8,
-      "eta_basis_slot_secs": 0.215,
-      "transaction_count": 568792567717
+      "progress_pct": 93.47,
+      "eta_hours": 1.7,
+      "eta_basis_slot_secs": 0.2122,
+      "transaction_count": 568822615240
     },
     "validators": {
-      "active_count": 655,
-      "delinquent_count": 10,
-      "delinquent_pct": 1.5,
-      "delinquent_stake_sol": 113577.54,
-      "delinquent_stake_pct": 0.027,
-      "total_active_stake_sol": 423439966.82,
+      "active_count": 654,
+      "delinquent_count": 11,
+      "delinquent_pct": 1.65,
+      "delinquent_stake_sol": 124230.85,
+      "delinquent_stake_pct": 0.029,
+      "total_active_stake_sol": 423429313.52,
       "nakamoto_coefficient": 18,
       "median_commission": 5,
       "zero_commission_count": 216,
@@ -105,9 +105,9 @@
       ]
     },
     "supply": {
-      "total_sol": 638346273.58,
-      "circulating_sol": 592430346.45,
-      "non_circulating_sol": 45915927.13,
+      "total_sol": 638346192.09,
+      "circulating_sol": 592430264.03,
+      "non_circulating_sol": 45915928.06,
       "circulating_pct": 92.81
     },
     "transaction_fees": {
@@ -126,9 +126,9 @@
       "label": "SPL Token program",
       "balance_sol": 0.2402,
       "recent_signature_count": 10,
-      "latest_signature": "3KrW4hyEGbWyAAGhFNYEtLAQ4R2yeATZFxNASjJdLWmMzQ9GXmXWmjqXhqa3nTa46YSG8Mj5izFstV6TmL6BHrzx",
-      "latest_block_time": 1795897425,
-      "errors_in_recent": 2
+      "latest_signature": "4RwbcMAysZnXPccf3HWpBi6TmQrhELAmMjgMPx3Ti5PHbTwdM8j1Zi75RkphsbJRyHeDrA5RAeK5RcEn4yRqHPXV",
+      "latest_block_time": 1795915588,
+      "errors_in_recent": 5
     },
     "activity": {
       "error": "no blocks could be sampled"
@@ -136,23 +136,23 @@
   },
   "market": {
     "price": {
-      "usd": 70.49,
-      "change_24h_pct": -2.14,
+      "usd": 70.29,
+      "change_24h_pct": -2.4,
       "market_cap_usd": 41629168803.52682,
-      "volume_24h_usd": 1431659687.2008605,
+      "volume_24h_usd": 1397387486.6304576,
       "source": "coingecko"
     },
     "tvl": {
-      "tvl_usd": 4576275414.49,
+      "tvl_usd": 4580289401.02,
       "rank_by_tvl": 3,
-      "share_of_all_chains_pct": 6.77,
+      "share_of_all_chains_pct": 6.79,
       "source": "defillama"
     },
     "dex_volume": {
-      "volume_24h_usd": 1031504044.38,
-      "volume_7d_usd": 8997528446.320002,
-      "change_24h_pct": 18.48,
-      "protocol_count": 146,
+      "volume_24h_usd": 960630564.1400001,
+      "volume_7d_usd": 7930291739.2300005,
+      "change_24h_pct": -6.87,
+      "protocol_count": 147,
       "top_dexes": [
         {
           "name": "PumpSwap",
@@ -163,48 +163,48 @@
           "volume_24h_usd": 111447631
         },
         {
-          "name": "Orca DEX",
-          "volume_24h_usd": 108628612
-        },
-        {
           "name": "Raydium AMM",
-          "volume_24h_usd": 98987576
+          "volume_24h_usd": 95445403
         },
         {
           "name": "pump.fun",
           "volume_24h_usd": 94898056
+        },
+        {
+          "name": "Orca DEX",
+          "volume_24h_usd": 92970435
         }
       ],
       "source": "defillama"
     },
     "stablecoins": {
-      "total_usd": 12951109733.77,
+      "total_usd": 12943593206.44,
       "by_peg": {
-        "peggedUSD": 12866594861.29,
-        "peggedEUR": 81972687.46,
+        "peggedUSD": 12859059759.22,
+        "peggedEUR": 81993776.89,
         "peggedJPY": 42.67,
-        "peggedCHF": 1188302.39,
-        "peggedAUD": 180441.66,
-        "peggedGBP": 481868.15,
+        "peggedCHF": 1180538.5,
+        "peggedAUD": 185158.01,
+        "peggedGBP": 481978.82,
         "peggedTRY": 158920.78,
-        "peggedCAD": 27755.23,
+        "peggedCAD": 27762.54,
         "peggedKRW": 0.7,
-        "peggedCOP": 4195.89,
+        "peggedCOP": 4196.17,
         "peggedMXN": 465443.51,
-        "peggedREAL": 35214.06
+        "peggedREAL": 35628.64
       },
       "source": "defillama"
     },
     "fees": {
-      "rev_24h_usd": 396006,
+      "rev_24h_usd": 396087,
       "network_fees_24h_usd": 309630,
-      "mev_tips_24h_usd": 86376,
-      "mev_share_of_rev_pct": 21.81,
-      "rev_annualised_usd": 144542190,
+      "mev_tips_24h_usd": 86457,
+      "mev_share_of_rev_pct": 21.83,
+      "rev_annualised_usd": 144571755,
       "mev_breakdown": [
         {
           "name": "Jito MEV Tips",
-          "tips_24h_usd": 78092
+          "tips_24h_usd": 78173
         },
         {
           "name": "Harmonic",
@@ -215,10 +215,10 @@
           "tips_24h_usd": 1533
         }
       ],
-      "app_fees_24h_usd": 5787664.67,
-      "app_fees_7d_usd": 48345567.60000001,
-      "app_fees_30d_usd": 265141196.9800002,
-      "app_fees_change_24h_pct": -5.95,
+      "app_fees_24h_usd": 5319572.720000001,
+      "app_fees_7d_usd": 41759454.89999999,
+      "app_fees_30d_usd": 253708490.9700001,
+      "app_fees_change_24h_pct": -7.66,
       "protocol_count": 397,
       "top_fee_earning_apps": [
         {
@@ -2363,15 +2363,15 @@
       "metric": "stablecoins_usd",
       "severity": "warning",
       "message": "stablecoins_usd is 2.1 sigma below its 288-point mean",
-      "value": 12951109733.77,
-      "expected": 15243229858.1964
+      "value": 12943593206.44,
+      "expected": 15230930714.3949
     },
     {
       "metric": "rwa_total_usd",
       "severity": "warning",
       "message": "rwa_total_usd is 2.2 sigma below its 288-point mean",
       "value": 527866885.27,
-      "expected": 584439640.7338
+      "expected": 584373556.7101
     }
   ]
 }

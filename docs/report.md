@@ -1,30 +1,30 @@
 # Solana Ecosystem Report
 
-Generated 2026-11-29 17:24:59 UTC by SolVitals.
+Generated 2026-11-29 23:13:05 UTC by SolVitals.
 
 ## Alerts
 
 - [WARNING] **stablecoins_usd** — stablecoins_usd is 2.3 sigma below its 288-point mean
-- [WARNING] **rwa_total_usd** — rwa_total_usd is 2.2 sigma below its 288-point mean
+- [WARNING] **rwa_total_usd** — rwa_total_usd is 2.1 sigma below its 288-point mean
 
 ## Network Performance
 
 | Metric | Value |
 | --- | --- |
-| Non-vote TPS | 1,571.14 |
-| Total TPS (incl. votes) | 1,571.14 |
+| Non-vote TPS | 2,031.82 |
+| Total TPS (incl. votes) | 2,031.82 |
 | Vote share of transactions | 0.00% |
-| Average slot time | 0.2151 s |
-| Current slot | 475,441,414 |
-| Block height | 453,453,725 |
+| Average slot time | 0.2138 s |
+| Current slot | 475,538,973 |
+| Block height | 453,551,252 |
 
 _Non-vote TPS is the figure that reflects user activity; consensus votes are transactions on Solana and inflate the raw count._
 
 ## Epoch
 
-Epoch **1100** — 55.88% complete (`###########.........`), ~11.3 hours remaining.
+Epoch **1100** — 78.47% complete (`################....`), ~5.5 hours remaining.
 
-Slot 241,414 of 432,000. Lifetime transaction count: 568,899,431,087.
+Slot 338,973 of 432,000. Lifetime transaction count: 568,938,114,959.
 
 ## Transaction costs and slot timing
 
@@ -35,14 +35,14 @@ Slot 241,414 of 432,000. Lifetime transaction count: 568,899,431,087.
 | 95th percentile | 0 |
 | Slots needing no priority fee | 100.0% |
 | Median total fee (200k CU, 1 sig) | 5e-06 SOL |
-| Measured slot time (`getBlockTime`) | 0.2138 s |
-| Deviation from 0.4s target | -46.55% |
+| Measured slot time (`getBlockTime`) | 0.213 s |
+| Deviation from 0.4s target | -46.75% |
 
 _Priority fees are per compute unit in micro-lamports. Median total assumes a 200k CU transaction with one signature._
 
 ### Watched account
 
-`TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA` (SPL Token program) — balance 0.2402 SOL, 10 recent signatures, 3 with errors.
+`TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA` (SPL Token program) — balance 0.2402 SOL, 10 recent signatures, 5 with errors.
 
 ## Validators
 
@@ -77,12 +77,12 @@ _The Nakamoto coefficient is the number of validators that would need to collude
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $71.79 (up 1.90%) |
-| Market cap | $42.54B |
-| DeFi TVL | $4.61B |
+| SOL price | $70.00 (down 0.91%) |
+| Market cap | $41.48B |
+| DeFi TVL | $4.59B |
 | TVL rank across chains | 3 |
-| DEX volume (24h) | $806.62M (down 21.80%) |
-| Stablecoin supply | $12.69B |
+| DEX volume (24h) | $806.62M (down 21.75%) |
+| Stablecoin supply | $12.63B |
 
 ### Real Economic Value (REV)
 
@@ -147,14 +147,14 @@ Fees earned by the 398 applications built on Solana -- DEXes, launchpads, wallet
 | DEX | Volume (24h) |
 | --- | --- |
 | PumpSwap | $192.06M |
-| Orca DEX | $111.02M |
-| Raydium AMM | $86.00M |
+| Orca DEX | $141.34M |
+| Raydium AMM | $103.45M |
 | pump.fun | $85.45M |
 | BisonFi | $66.24M |
 
 ## Supply
 
-Circulating 592,485,432 SOL of 638,407,185 total (92.81%).
+Circulating 592,485,326 SOL of 638,407,081 total (92.81%).
 
 ## Ecosystem growth (solana.com/data)
 

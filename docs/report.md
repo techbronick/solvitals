@@ -1,6 +1,6 @@
 # Solana Ecosystem Report
 
-Generated 2026-11-29 23:13:05 UTC by SolVitals.
+Generated 2026-11-30 04:12:54 UTC by SolVitals.
 
 ## Alerts
 
@@ -11,20 +11,20 @@ Generated 2026-11-29 23:13:05 UTC by SolVitals.
 
 | Metric | Value |
 | --- | --- |
-| Non-vote TPS | 2,031.82 |
-| Total TPS (incl. votes) | 2,031.82 |
+| Non-vote TPS | 1,303.48 |
+| Total TPS (incl. votes) | 1,303.48 |
 | Vote share of transactions | 0.00% |
-| Average slot time | 0.2138 s |
-| Current slot | 475,538,973 |
-| Block height | 453,551,252 |
+| Average slot time | 0.2132 s |
+| Current slot | 475,623,113 |
+| Block height | 453,635,376 |
 
 _Non-vote TPS is the figure that reflects user activity; consensus votes are transactions on Solana and inflate the raw count._
 
 ## Epoch
 
-Epoch **1100** — 78.47% complete (`################....`), ~5.5 hours remaining.
+Epoch **1100** — 97.94% complete (`####################`), ~0.5 hours remaining.
 
-Slot 338,973 of 432,000. Lifetime transaction count: 568,938,114,959.
+Slot 423,114 of 432,000. Lifetime transaction count: 568,968,990,653.
 
 ## Transaction costs and slot timing
 
@@ -35,14 +35,14 @@ Slot 338,973 of 432,000. Lifetime transaction count: 568,938,114,959.
 | 95th percentile | 0 |
 | Slots needing no priority fee | 100.0% |
 | Median total fee (200k CU, 1 sig) | 5e-06 SOL |
-| Measured slot time (`getBlockTime`) | 0.213 s |
-| Deviation from 0.4s target | -46.75% |
+| Measured slot time (`getBlockTime`) | 0.2136 s |
+| Deviation from 0.4s target | -46.6% |
 
 _Priority fees are per compute unit in micro-lamports. Median total assumes a 200k CU transaction with one signature._
 
 ### Watched account
 
-`TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA` (SPL Token program) — balance 0.2402 SOL, 10 recent signatures, 5 with errors.
+`TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA` (SPL Token program) — balance 0.2402 SOL, 10 recent signatures, 0 with errors.
 
 ## Validators
 
@@ -77,29 +77,29 @@ _The Nakamoto coefficient is the number of validators that would need to collude
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $70.00 (down 0.91%) |
-| Market cap | $41.48B |
-| DeFi TVL | $4.59B |
+| SOL price | $71.90 (up 2.29%) |
+| Market cap | $42.60B |
+| DeFi TVL | $4.62B |
 | TVL rank across chains | 3 |
-| DEX volume (24h) | $806.62M (down 21.75%) |
-| Stablecoin supply | $12.63B |
+| DEX volume (24h) | $862.41M (up 6.92%) |
+| Stablecoin supply | $12.60B |
 
 ### Real Economic Value (REV)
 
 | Component | 24h |
 | --- | --- |
-| **REV (total)** | **$380.46K** |
-| Network fees | $291.34K |
-| MEV tips (out-of-protocol) | $89.12K (23.42% of REV) |
-| Annualised REV run-rate | $138.87M |
+| **REV (total)** | **$394.56K** |
+| Network fees | $304.79K |
+| MEV tips (out-of-protocol) | $89.77K (22.75% of REV) |
+| Annualised REV run-rate | $144.01M |
 
 _REV is what the **network** captures. It is a different and much smaller figure than fees earned by applications built on Solana, which follow separately -- conflating the two overstates REV by more than 10x._
 
 | MEV source | Tips (24h) |
 | --- | --- |
 | Jito MEV Tips | $81.17K |
-| Harmonic | $6.17K |
-| bloXroute | $1.79K |
+| Harmonic | $7.14K |
+| bloXroute | $1.46K |
 
 ### Application fees (distinct from REV)
 
@@ -107,23 +107,23 @@ Fees earned by the 398 applications built on Solana -- DEXes, launchpads, wallet
 
 | Window | Application fees |
 | --- | --- |
-| 24 hours | $5.48M (down 5.08%) |
-| 7 days | $46.83M |
-| 30 days | $258.77M |
+| 24 hours | $5.45M (down 0.40%) |
+| 7 days | $43.27M |
+| 30 days | $249.75M |
 
 | Top fee-earning app | Fees (24h) |
 | --- | --- |
 | PumpSwap | $1.18M |
-| pump.fun | $1.06M |
+| pump.fun | $1.03M |
+| Solana | $304.79K |
 | Axiom | $303.64K |
-| Solana | $291.34K |
 | Sanctum Validator LSTs | $198.44K |
 
 ## Tokenized assets
 
 | Metric | Value |
 | --- | --- |
-| Total tokenized RWA | $528.56M |
+| Total tokenized RWA | $529.36M |
 | Tokenized equities | $0 (0.0% of RWA) |
 | RWA protocols on Solana | 11 |
 
@@ -131,30 +131,30 @@ Fees earned by the 398 applications built on Solana -- DEXes, launchpads, wallet
 
 | Protocol | Value | Category |
 | --- | --- | --- |
-| OnRe | $292.69M | RWA |
-| Huma | $226.68M | RWA |
-| International Stable Currency | $2.37M | RWA |
+| OnRe | $292.62M | RWA |
+| Huma | $227.49M | RWA |
+| International Stable Currency | $2.44M | RWA |
 | Mansory | $2.29M | RWA |
 | Exceed Finance exUSDC | $1.89M | RWA |
-| Byzanlink RWA Markets | $959.43K | RWA |
+| Byzanlink RWA Markets | $959.41K | RWA |
 | KAIO | $774.58K | RWA |
-| Solayer USD | $637.79K | RWA |
-| Credible Finance | $241.33K | RWA |
+| Solayer USD | $637.77K | RWA |
+| Credible Finance | $241.32K | RWA |
 | TruCore | $11.17K | RWA |
 
 ### Top DEXes by 24h volume
 
 | DEX | Volume (24h) |
 | --- | --- |
-| PumpSwap | $192.06M |
-| Orca DEX | $141.34M |
-| Raydium AMM | $103.45M |
+| PumpSwap | $169.32M |
+| Orca DEX | $157.51M |
+| Raydium AMM | $101.13M |
 | pump.fun | $85.45M |
 | BisonFi | $66.24M |
 
 ## Supply
 
-Circulating 592,485,326 SOL of 638,407,081 total (92.81%).
+Circulating 592,485,243 SOL of 638,406,998 total (92.81%).
 
 ## Ecosystem growth (solana.com/data)
 
@@ -185,11 +185,11 @@ The same metric is published by multiple providers with different methodologies.
 
 ## Announcements from key accounts
 
-- **@solana** — Introducing Solana Playground - where you learn, build and deploy Solana programs right in your browser. An AI agent explains the code and edits it with you. Start here: https://t.co/nM0ySqDkfO https://t.co/SFKYYTx04n [(link)](https://x.com/solana/status/2126148670769009006)
-- **@solana** — next year @temporal_xyz is shipping three revolutionary new technologies on @solana: https://t.co/U1EtFVCRyk [(link)](https://x.com/solana/status/2126064358317064514)
-- **@solana** — "There's over $25 Trillion in private markets today that would benefit from being tokenized." @DegenMack President of @MetaplexFndn unpacks the @solana token supercycle and how @metaplex is balancing DeFi & institutional needs. Here's what… [(link)](https://x.com/solana/status/2125956801707339991)
+- **@solana** — Swap privately into any token on Solana https://t.co/wAlaU7pzio [(link)](https://x.com/solana/status/2127145963131424794)
+- **@solana** — Solana Renaissance, Part III: Magnum Opus Michelangelo had a pope. The Statue of Liberty's pedestal had 120,000+ people, most giving about a dollar or less. The next great artist might have a group chat, and raise via Solana. https://t.co/… [(link)](https://x.com/solana/status/2127118182125101501)
+- **@solana** — Bladerite has 100K+ downloads on Google Play. Android players, help the next person who installs it: What’s one thing you wish you’d known before your first match? https://t.co/emzIlWzQNb [(link)](https://x.com/solana/status/2127068217495720099)
+- **@solana** — While Wall Street took Thursday off for Thanksgiving, tokenized stocks on Solana did $85M+. Japan's largest financial groups went live onchain, and devs got an AI-powered IDE right in the browser. Here’s what happened over the week: 📰 Head… [(link)](https://x.com/solana/status/2127039882094641286)
 - **@solanalabs** — Name one app you're thankful for on Solana (Mobile) 🦃 [(link)](https://x.com/solanalabs/status/2125954929437323284)
-- **@solana** — Would you sign a contract you couldn't read? Clear signing is now on Solana https://t.co/BzHTsHyrod [(link)](https://x.com/solana/status/2125934915569193418)
 - **@solanalabs** — Cohort 6 applications close Friday, 12/4 (link below) → Solana Labs support on your biggest challenges → 1:1s with 100+ founders, operators, and VCs → In NYC, where tech, Wall Street, and Solana meet @EmonMotamedi breaks down how it works … [(link)](https://x.com/solanalabs/status/2125283355054981424)
 - **@solanalabs** — Introducing @leapxyz, a Solana Labs Company. Built by the team behind Dialect and integrated with the best of the Solana ecosystem. Available now in early access 👇 [(link)](https://x.com/solanalabs/status/2118389929894084864)
 - **@solanalabs** — Introducing Leap, the mobile trading app designed for high performance. A Solana Labs Company. Early access starts today. 🧵👇 https://t.co/5zaBE5nyOk [(link)](https://x.com/solanalabs/status/2118387847853908115)

@@ -1,11 +1,11 @@
 {
-  "captured_at": "2026-12-05 01:58:36",
+  "captured_at": "2026-12-05 10:10:46",
   "generator": "solvitals/1.0.0",
   "chain": {
     "slot_timing": {
-      "measured_slot_time_secs": 0.2144,
+      "measured_slot_time_secs": 0.214,
       "target_slot_time_secs": 0.4,
-      "deviation_from_target_pct": -46.4,
+      "deviation_from_target_pct": -46.5,
       "slots_spanned": 5000,
       "method": "getBlockTime"
     },
@@ -13,23 +13,23 @@
       "status": "ok"
     },
     "performance": {
-      "tps_total": 3012.27,
-      "tps_non_vote": 3012.27,
+      "tps_total": 1279.02,
+      "tps_non_vote": 1279.02,
       "vote_share_pct": 0.0,
-      "avg_slot_time_secs": 0.2132,
-      "latest_sample_slot": 477600122,
+      "avg_slot_time_secs": 0.2129,
+      "latest_sample_slot": 477738383,
       "samples_used": 5,
-      "block_height": 455610683,
-      "current_slot": 477600387
+      "block_height": 455748572,
+      "current_slot": 477738392
     },
     "epoch": {
       "epoch": 1105,
-      "slot_index": 240387,
+      "slot_index": 378392,
       "slots_in_epoch": 432000,
-      "progress_pct": 55.65,
-      "eta_hours": 11.4,
-      "eta_basis_slot_secs": 0.2144,
-      "transaction_count": 569774366271
+      "progress_pct": 87.59,
+      "eta_hours": 3.2,
+      "eta_basis_slot_secs": 0.214,
+      "transaction_count": 569826466644
     },
     "validators": {
       "active_count": 639,
@@ -105,9 +105,9 @@
       ]
     },
     "supply": {
-      "total_sol": 638710393.17,
-      "circulating_sol": 593002500.38,
-      "non_circulating_sol": 45707892.79,
+      "total_sol": 638710255.26,
+      "circulating_sol": 593002361.77,
+      "non_circulating_sol": 45707893.5,
       "circulating_pct": 92.84
     },
     "transaction_fees": {
@@ -126,9 +126,9 @@
       "label": "SPL Token program",
       "balance_sol": 0.2402,
       "recent_signature_count": 10,
-      "latest_signature": "35DefMBanj7X8QKd4RdyB52F6MLaVebeL9b3Svi74M37DHfWjzWRzDcpf9KVXWBRifREU5BCQJVx4vLh8hkzEF1U",
-      "latest_block_time": 1796435924,
-      "errors_in_recent": 1
+      "latest_signature": "4ZGgbSiVUo18jv1dT7iPuGmPTrurNjiJFD5XjQpBiGsGzdBiSxdcET9BW8LZth39rVBR68xxjLp8TXzK7bLNva2p",
+      "latest_block_time": 1796465451,
+      "errors_in_recent": 2
     },
     "activity": {
       "error": "no blocks could be sampled"
@@ -136,27 +136,27 @@
   },
   "market": {
     "price": {
-      "usd": 54.96,
-      "change_24h_pct": -20.13,
-      "market_cap_usd": 32610047665.56986,
-      "volume_24h_usd": 8851406732.053135,
+      "usd": 57.19,
+      "change_24h_pct": -14.32,
+      "market_cap_usd": 33890945042.456562,
+      "volume_24h_usd": 9919808068.479443,
       "source": "coingecko"
     },
     "tvl": {
-      "tvl_usd": 3993308706.64,
+      "tvl_usd": 4035504238.57,
       "rank_by_tvl": 2,
-      "share_of_all_chains_pct": 6.88,
+      "share_of_all_chains_pct": 6.97,
       "source": "defillama"
     },
     "dex_volume": {
-      "volume_24h_usd": 2368601369.9100003,
-      "volume_7d_usd": 9180540742.560005,
-      "change_24h_pct": -6.48,
+      "volume_24h_usd": 2383109754.9100003,
+      "volume_7d_usd": 9205434786.560005,
+      "change_24h_pct": -5.91,
       "protocol_count": 150,
       "top_dexes": [
         {
           "name": "Orca DEX",
-          "volume_24h_usd": 561330908
+          "volume_24h_usd": 609201868
         },
         {
           "name": "BisonFi",
@@ -167,44 +167,44 @@
           "volume_24h_usd": 257797222
         },
         {
-          "name": "PumpSwap",
-          "volume_24h_usd": 182147131
+          "name": "Raydium AMM",
+          "volume_24h_usd": 240810375
         },
         {
-          "name": "Scorch",
-          "volume_24h_usd": 155326990
+          "name": "PumpSwap",
+          "volume_24h_usd": 182147131
         }
       ],
       "source": "defillama"
     },
     "stablecoins": {
-      "total_usd": 12043858056.54,
+      "total_usd": 12029373359.0,
       "by_peg": {
-        "peggedUSD": 11947048806.42,
-        "peggedEUR": 94074311.32,
-        "peggedJPY": 36.17,
-        "peggedCHF": 1219093.77,
-        "peggedAUD": 180447.71,
-        "peggedGBP": 495533.65,
+        "peggedUSD": 11931640685.17,
+        "peggedEUR": 95052112.68,
+        "peggedJPY": 36.89,
+        "peggedCHF": 1157626.5,
+        "peggedAUD": 181577.71,
+        "peggedGBP": 495131.78,
         "peggedTRY": 158263.94,
-        "peggedCAD": 35343.22,
+        "peggedCAD": 35295.08,
         "peggedKRW": 0.7,
         "peggedCOP": 4327.26,
-        "peggedMXN": 497594.03,
-        "peggedREAL": 144298.35
+        "peggedMXN": 500237.25,
+        "peggedREAL": 148064.05
       },
       "source": "defillama"
     },
     "fees": {
-      "rev_24h_usd": 688023,
-      "network_fees_24h_usd": 440978,
-      "mev_tips_24h_usd": 247045,
-      "mev_share_of_rev_pct": 35.91,
-      "rev_annualised_usd": 251128395,
+      "rev_24h_usd": 637196,
+      "network_fees_24h_usd": 387224,
+      "mev_tips_24h_usd": 249972,
+      "mev_share_of_rev_pct": 39.23,
+      "rev_annualised_usd": 232576540,
       "mev_breakdown": [
         {
           "name": "Jito MEV Tips",
-          "tips_24h_usd": 221105
+          "tips_24h_usd": 224032
         },
         {
           "name": "Harmonic",
@@ -215,15 +215,15 @@
           "tips_24h_usd": 1741
         }
       ],
-      "app_fees_24h_usd": 8316034.849999999,
-      "app_fees_7d_usd": 48246976.22000002,
-      "app_fees_30d_usd": 238456097.01000038,
-      "app_fees_change_24h_pct": -22.19,
+      "app_fees_24h_usd": 8714679.859999998,
+      "app_fees_7d_usd": 51056212.40000003,
+      "app_fees_30d_usd": 241265333.19000033,
+      "app_fees_change_24h_pct": -18.46,
       "protocol_count": 409,
       "top_fee_earning_apps": [
         {
           "name": "Jupiter Perpetual Exchange",
-          "fees_24h_usd": 1544257
+          "fees_24h_usd": 1922599
         },
         {
           "name": "PumpSwap",
@@ -238,15 +238,15 @@
           "fees_24h_usd": 536445
         },
         {
-          "name": "Solana",
-          "fees_24h_usd": 440978
+          "name": "Orca DEX",
+          "fees_24h_usd": 421685
         }
       ],
       "note": "REV = network fees (DeFiLlama 'Chain' category) + out-of-protocol MEV tips ('MEV' category). app_fees is the separate, much larger figure for fees earned by applications on Solana.",
       "source": "defillama"
     },
     "tokenized_assets": {
-      "total_rwa_usd": 246859730.4,
+      "total_rwa_usd": 246944467.17,
       "protocol_count": 10,
       "equities_usd": 0,
       "equities_share_pct": 0.0,
@@ -254,71 +254,71 @@
       "top_protocols": [
         {
           "name": "Huma",
-          "tvl_usd": 237940372.64,
-          "change_24h_pct": -8.252,
+          "tvl_usd": 238030092.63,
+          "change_24h_pct": -8.238,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "International Stable Currency",
-          "tvl_usd": 2398736.49,
-          "change_24h_pct": 0.312,
+          "tvl_usd": 2394969.29,
+          "change_24h_pct": -0.566,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "Mansory",
-          "tvl_usd": 2102018.87,
-          "change_24h_pct": -7.669,
+          "tvl_usd": 2101552.07,
+          "change_24h_pct": -6.404,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "Exceed Finance exUSDC",
-          "tvl_usd": 1893921.13,
-          "change_24h_pct": 0.033,
+          "tvl_usd": 1893766.67,
+          "change_24h_pct": 0.05,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "Byzanlink RWA Markets",
-          "tvl_usd": 961965.74,
-          "change_24h_pct": 0.276,
+          "tvl_usd": 961743.8,
+          "change_24h_pct": 0.019,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "KAIO",
-          "tvl_usd": 774739.94,
-          "change_24h_pct": -1.189,
+          "tvl_usd": 774503.32,
+          "change_24h_pct": -1.195,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "Solayer USD",
-          "tvl_usd": 637552.4,
-          "change_24h_pct": 0.012,
+          "tvl_usd": 637430.75,
+          "change_24h_pct": 0.003,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "Credible Finance",
-          "tvl_usd": 139241.66,
-          "change_24h_pct": -0.003,
+          "tvl_usd": 139227.61,
+          "change_24h_pct": -0.013,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "TruCore",
-          "tvl_usd": 11180.53,
-          "change_24h_pct": 0.011,
+          "tvl_usd": 11180.03,
+          "change_24h_pct": 0.019,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "Credix",
           "tvl_usd": 1.0,
-          "change_24h_pct": -0.002,
+          "change_24h_pct": 0.009,
           "category": "RWA",
           "is_equity": false
         }
@@ -2301,39 +2301,39 @@
     "posts": [
       {
         "handle": "solana",
-        "text": "https://t.co/N4Gy2XARBX",
-        "created_at": "Fri Dec 04 08:30:00 +0000 2026",
-        "url": "https://x.com/solana/status/2128768770751725865"
+        "text": "\ud83c\udfc6 $100K+ in prizes. Long Tail, a @solana hackathon by @coingecko_api & @superteam is open. Two weeks to build, 1 to 15 Dec: \u2022 $25K USDC + $84K in API prizes \u2022 4 tracks: Consumer Apps, AI Agents, Trading, & Analytics \u2022 Free API access for b\u2026",
+        "created_at": "Sat Dec 05 08:07:53 +0000 2026",
+        "url": "https://x.com/solana/status/2129125593220370927"
       },
       {
         "handle": "solana",
-        "text": "Watch full interview with @RealVision https://t.co/YAmczZ1Zbn",
-        "created_at": "Fri Dec 04 05:09:50 +0000 2026",
-        "url": "https://x.com/solana/status/2128718396498022599"
+        "text": "https://t.co/o0fbQ7r8JG",
+        "created_at": "Sat Dec 05 06:12:34 +0000 2026",
+        "url": "https://x.com/solana/status/2129096571719680467"
       },
       {
         "handle": "solana",
-        "text": "Want to know what it\u2019s like to attend your first Breakpoint? Listen to Chewie, Emma and Angela chat about their experiences. https://t.co/r2xpeH1Pvi",
-        "created_at": "Thu Dec 03 18:18:06 +0000 2026",
-        "url": "https://x.com/solana/status/2128554384200237341"
+        "text": "How Solana is going post-quantum https://t.co/vNh0lR85Za",
+        "created_at": "Sat Dec 05 06:12:33 +0000 2026",
+        "url": "https://x.com/solana/status/2129096568611672422"
       },
       {
         "handle": "solanalabs",
-        "text": "Cohort 6 applications close tomorrow \u2022 3 months in NYC, from March 2027 \u2022 Hands-on support from Solana Labs \u2022 Meet top founders, investors and operators Alumni include @sanctumso, @MarinadeFinance, @solomon_labs, @clawpumptech, @chakra_ai \u2026",
-        "created_at": "Thu Dec 03 16:31:35 +0000 2026",
-        "url": "https://x.com/solanalabs/status/2128527579959513501"
+        "text": "We\u2019re joining the Long Tail Hackathon with @coingecko_api and @SuperteamEarn \ud83d\udcf1 A dedicated Seeker track with $16K+ in prizes across 5 winners, challenging builders to create mobile apps for the Solana dApp Store. Submissions close December\u2026",
+        "created_at": "Fri Dec 04 17:10:28 +0000 2026",
+        "url": "https://x.com/solanalabs/status/2128899749663170836"
+      },
+      {
+        "handle": "solanalabs",
+        "text": "Solana Mobile (@solanamobile) joins the Long Tail hackathon \ud83d\udcf1 New track, +$16,442 in prizes across 5 winners: \u2705 $6,250 USDC \u2705 8 Seeker phones \u2705 $6,192 in Coingecko API plans The hackathon prize pool is now $125K+ across 5 tracks. Submissio\u2026",
+        "created_at": "Fri Dec 04 17:00:55 +0000 2026",
+        "url": "https://x.com/solanalabs/status/2128897347157676291"
       },
       {
         "handle": "solana",
         "text": "NEW: Solana protocol developers will bring post-quantum asset security to Solana mainnet by March 31, 2027. Simply put: Assets on Solana are safe today against known attacks, and will be secured with post-quantum cryptography by the end of\u2026",
         "created_at": "Thu Dec 03 07:35:51 +0000 2026",
         "url": "https://x.com/solana/status/2128392754850054634"
-      },
-      {
-        "handle": "solanalabs",
-        "text": "Join @incubator and spend 3 months in NYC building alongside the @solanalabs team. Hands-on support across dev, go-to-market, fundraising, and brand, and a front-row seat in the ecosystem. Deadline to apply for Cohort 6 is Friday, Dec 4 ht\u2026",
-        "created_at": "Tue Dec 01 19:07:00 +0000 2026",
-        "url": "https://x.com/solanalabs/status/2127841913541693480"
       },
       {
         "handle": "solanalabs",
@@ -2362,9 +2362,9 @@
     {
       "metric": "rwa_total_usd",
       "severity": "critical",
-      "message": "rwa_total_usd is 10.4 sigma below its 288-point mean",
-      "value": 246859730.4,
-      "expected": 583530205.7731
+      "message": "rwa_total_usd is 8.8 sigma below its 288-point mean",
+      "value": 246944467.17,
+      "expected": 582511668.6443
     },
     {
       "metric": "delinquent_pct",
@@ -2374,32 +2374,25 @@
       "expected": "< 5.0"
     },
     {
-      "metric": "tps_non_vote",
-      "severity": "warning",
-      "message": "tps_non_vote is 2.3 sigma above its 288-point mean",
-      "value": 3012.27,
-      "expected": 1851.9341
-    },
-    {
       "metric": "price_usd",
       "severity": "warning",
-      "message": "price_usd is 2.6 sigma below its 288-point mean",
-      "value": 54.96,
-      "expected": 96.3953
+      "message": "price_usd is 2.4 sigma below its 288-point mean",
+      "value": 57.19,
+      "expected": 96.1711
     },
     {
       "metric": "tvl_usd",
       "severity": "warning",
-      "message": "tvl_usd is 2.5 sigma below its 288-point mean",
-      "value": 3993308706.64,
-      "expected": 5616180627.1506
+      "message": "tvl_usd is 2.4 sigma below its 288-point mean",
+      "value": 4035504238.57,
+      "expected": 5607259940.7882
     },
     {
       "metric": "stablecoins_usd",
       "severity": "warning",
       "message": "stablecoins_usd is 2.5 sigma below its 288-point mean",
-      "value": 12043858056.54,
-      "expected": 15068384953.6913
+      "value": 12029373359.0,
+      "expected": 15054027080.4163
     }
   ]
 }

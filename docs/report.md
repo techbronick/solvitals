@@ -1,34 +1,33 @@
 # Solana Ecosystem Report
 
-Generated 2026-12-05 01:58:36 UTC by SolVitals.
+Generated 2026-12-05 10:10:46 UTC by SolVitals.
 
 ## Alerts
 
-- [CRITICAL] **rwa_total_usd** — rwa_total_usd is 10.4 sigma below its 288-point mean
+- [CRITICAL] **rwa_total_usd** — rwa_total_usd is 8.8 sigma below its 288-point mean
 - [WARNING] **delinquent_pct** — delinquent_pct is 5.05 (elevated above 5.0)
-- [WARNING] **tps_non_vote** — tps_non_vote is 2.3 sigma above its 288-point mean
-- [WARNING] **price_usd** — price_usd is 2.6 sigma below its 288-point mean
-- [WARNING] **tvl_usd** — tvl_usd is 2.5 sigma below its 288-point mean
+- [WARNING] **price_usd** — price_usd is 2.4 sigma below its 288-point mean
+- [WARNING] **tvl_usd** — tvl_usd is 2.4 sigma below its 288-point mean
 - [WARNING] **stablecoins_usd** — stablecoins_usd is 2.5 sigma below its 288-point mean
 
 ## Network Performance
 
 | Metric | Value |
 | --- | --- |
-| Non-vote TPS | 3,012.27 |
-| Total TPS (incl. votes) | 3,012.27 |
+| Non-vote TPS | 1,279.02 |
+| Total TPS (incl. votes) | 1,279.02 |
 | Vote share of transactions | 0.00% |
-| Average slot time | 0.2132 s |
-| Current slot | 477,600,387 |
-| Block height | 455,610,683 |
+| Average slot time | 0.2129 s |
+| Current slot | 477,738,392 |
+| Block height | 455,748,572 |
 
 _Non-vote TPS is the figure that reflects user activity; consensus votes are transactions on Solana and inflate the raw count._
 
 ## Epoch
 
-Epoch **1105** — 55.65% complete (`###########.........`), ~11.4 hours remaining.
+Epoch **1105** — 87.59% complete (`##################..`), ~3.2 hours remaining.
 
-Slot 240,387 of 432,000. Lifetime transaction count: 569,774,366,271.
+Slot 378,392 of 432,000. Lifetime transaction count: 569,826,466,644.
 
 ## Transaction costs and slot timing
 
@@ -39,14 +38,14 @@ Slot 240,387 of 432,000. Lifetime transaction count: 569,774,366,271.
 | 95th percentile | 0 |
 | Slots needing no priority fee | 100.0% |
 | Median total fee (200k CU, 1 sig) | 5e-06 SOL |
-| Measured slot time (`getBlockTime`) | 0.2144 s |
-| Deviation from 0.4s target | -46.4% |
+| Measured slot time (`getBlockTime`) | 0.214 s |
+| Deviation from 0.4s target | -46.5% |
 
 _Priority fees are per compute unit in micro-lamports. Median total assumes a 200k CU transaction with one signature._
 
 ### Watched account
 
-`TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA` (SPL Token program) — balance 0.2402 SOL, 10 recent signatures, 1 with errors.
+`TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA` (SPL Token program) — balance 0.2402 SOL, 10 recent signatures, 2 with errors.
 
 ## Validators
 
@@ -81,27 +80,27 @@ _The Nakamoto coefficient is the number of validators that would need to collude
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $54.96 (down 20.13%) |
-| Market cap | $32.61B |
-| DeFi TVL | $3.99B |
+| SOL price | $57.19 (down 14.32%) |
+| Market cap | $33.89B |
+| DeFi TVL | $4.04B |
 | TVL rank across chains | 2 |
-| DEX volume (24h) | $2.37B (down 6.48%) |
-| Stablecoin supply | $12.04B |
+| DEX volume (24h) | $2.38B (down 5.91%) |
+| Stablecoin supply | $12.03B |
 
 ### Real Economic Value (REV)
 
 | Component | 24h |
 | --- | --- |
-| **REV (total)** | **$688.02K** |
-| Network fees | $440.98K |
-| MEV tips (out-of-protocol) | $247.04K (35.91% of REV) |
-| Annualised REV run-rate | $251.13M |
+| **REV (total)** | **$637.20K** |
+| Network fees | $387.22K |
+| MEV tips (out-of-protocol) | $249.97K (39.23% of REV) |
+| Annualised REV run-rate | $232.58M |
 
 _REV is what the **network** captures. It is a different and much smaller figure than fees earned by applications built on Solana, which follow separately -- conflating the two overstates REV by more than 10x._
 
 | MEV source | Tips (24h) |
 | --- | --- |
-| Jito MEV Tips | $221.10K |
+| Jito MEV Tips | $224.03K |
 | Harmonic | $24.20K |
 | bloXroute | $1.74K |
 
@@ -111,23 +110,23 @@ Fees earned by the 409 applications built on Solana -- DEXes, launchpads, wallet
 
 | Window | Application fees |
 | --- | --- |
-| 24 hours | $8.32M (down 22.19%) |
-| 7 days | $48.25M |
-| 30 days | $238.46M |
+| 24 hours | $8.71M (down 18.46%) |
+| 7 days | $51.06M |
+| 30 days | $241.27M |
 
 | Top fee-earning app | Fees (24h) |
 | --- | --- |
-| Jupiter Perpetual Exchange | $1.54M |
+| Jupiter Perpetual Exchange | $1.92M |
 | PumpSwap | $1.16M |
 | pump.fun | $929.96K |
 | Meteora DLMM | $536.45K |
-| Solana | $440.98K |
+| Orca DEX | $421.69K |
 
 ## Tokenized assets
 
 | Metric | Value |
 | --- | --- |
-| Total tokenized RWA | $246.86M |
+| Total tokenized RWA | $246.94M |
 | Tokenized equities | $0 (0.0% of RWA) |
 | RWA protocols on Solana | 10 |
 
@@ -135,14 +134,14 @@ Fees earned by the 409 applications built on Solana -- DEXes, launchpads, wallet
 
 | Protocol | Value | Category |
 | --- | --- | --- |
-| Huma | $237.94M | RWA |
-| International Stable Currency | $2.40M | RWA |
+| Huma | $238.03M | RWA |
+| International Stable Currency | $2.39M | RWA |
 | Mansory | $2.10M | RWA |
 | Exceed Finance exUSDC | $1.89M | RWA |
-| Byzanlink RWA Markets | $961.97K | RWA |
-| KAIO | $774.74K | RWA |
-| Solayer USD | $637.55K | RWA |
-| Credible Finance | $139.24K | RWA |
+| Byzanlink RWA Markets | $961.74K | RWA |
+| KAIO | $774.50K | RWA |
+| Solayer USD | $637.43K | RWA |
+| Credible Finance | $139.23K | RWA |
 | TruCore | $11.18K | RWA |
 | Credix | $1 | RWA |
 
@@ -150,15 +149,15 @@ Fees earned by the 409 applications built on Solana -- DEXes, launchpads, wallet
 
 | DEX | Volume (24h) |
 | --- | --- |
-| Orca DEX | $561.33M |
+| Orca DEX | $609.20M |
 | BisonFi | $347.22M |
 | Meteora DLMM | $257.80M |
+| Raydium AMM | $240.81M |
 | PumpSwap | $182.15M |
-| Scorch | $155.33M |
 
 ## Supply
 
-Circulating 593,002,500 SOL of 638,710,393 total (92.84%).
+Circulating 593,002,362 SOL of 638,710,255 total (92.84%).
 
 ## Ecosystem growth (solana.com/data)
 
@@ -189,12 +188,12 @@ The same metric is published by multiple providers with different methodologies.
 
 ## Announcements from key accounts
 
-- **@solana** — https://t.co/N4Gy2XARBX [(link)](https://x.com/solana/status/2128768770751725865)
-- **@solana** — Watch full interview with @RealVision https://t.co/YAmczZ1Zbn [(link)](https://x.com/solana/status/2128718396498022599)
-- **@solana** — Want to know what it’s like to attend your first Breakpoint? Listen to Chewie, Emma and Angela chat about their experiences. https://t.co/r2xpeH1Pvi [(link)](https://x.com/solana/status/2128554384200237341)
-- **@solanalabs** — Cohort 6 applications close tomorrow • 3 months in NYC, from March 2027 • Hands-on support from Solana Labs • Meet top founders, investors and operators Alumni include @sanctumso, @MarinadeFinance, @solomon_labs, @clawpumptech, @chakra_ai … [(link)](https://x.com/solanalabs/status/2128527579959513501)
+- **@solana** — 🏆 $100K+ in prizes. Long Tail, a @solana hackathon by @coingecko_api & @superteam is open. Two weeks to build, 1 to 15 Dec: • $25K USDC + $84K in API prizes • 4 tracks: Consumer Apps, AI Agents, Trading, & Analytics • Free API access for b… [(link)](https://x.com/solana/status/2129125593220370927)
+- **@solana** — https://t.co/o0fbQ7r8JG [(link)](https://x.com/solana/status/2129096571719680467)
+- **@solana** — How Solana is going post-quantum https://t.co/vNh0lR85Za [(link)](https://x.com/solana/status/2129096568611672422)
+- **@solanalabs** — We’re joining the Long Tail Hackathon with @coingecko_api and @SuperteamEarn 📱 A dedicated Seeker track with $16K+ in prizes across 5 winners, challenging builders to create mobile apps for the Solana dApp Store. Submissions close December… [(link)](https://x.com/solanalabs/status/2128899749663170836)
+- **@solanalabs** — Solana Mobile (@solanamobile) joins the Long Tail hackathon 📱 New track, +$16,442 in prizes across 5 winners: ✅ $6,250 USDC ✅ 8 Seeker phones ✅ $6,192 in Coingecko API plans The hackathon prize pool is now $125K+ across 5 tracks. Submissio… [(link)](https://x.com/solanalabs/status/2128897347157676291)
 - **@solana** — NEW: Solana protocol developers will bring post-quantum asset security to Solana mainnet by March 31, 2027. Simply put: Assets on Solana are safe today against known attacks, and will be secured with post-quantum cryptography by the end of… [(link)](https://x.com/solana/status/2128392754850054634)
-- **@solanalabs** — Join @incubator and spend 3 months in NYC building alongside the @solanalabs team. Hands-on support across dev, go-to-market, fundraising, and brand, and a front-row seat in the ecosystem. Deadline to apply for Cohort 6 is Friday, Dec 4 ht… [(link)](https://x.com/solanalabs/status/2127841913541693480)
 - **@solanalabs** — Introducing @leapxyz, a Solana Labs Company. Built by the team behind Dialect and integrated with the best of the Solana ecosystem. Available now in early access 👇 [(link)](https://x.com/solanalabs/status/2118389929894084864)
 - **@solanalabs** — Introducing Leap, the mobile trading app designed for high performance. A Solana Labs Company. Early access starts today. 🧵👇 https://t.co/5zaBE5nyOk [(link)](https://x.com/solanalabs/status/2118387847853908115)
 

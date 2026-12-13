@@ -1,11 +1,11 @@
 {
-  "captured_at": "2026-12-13 07:03:34",
+  "captured_at": "2026-12-13 22:47:05",
   "generator": "solvitals/1.0.0",
   "chain": {
     "slot_timing": {
-      "measured_slot_time_secs": 0.2144,
+      "measured_slot_time_secs": 0.2152,
       "target_slot_time_secs": 0.4,
-      "deviation_from_target_pct": -46.4,
+      "deviation_from_target_pct": -46.2,
       "slots_spanned": 5000,
       "method": "getBlockTime"
     },
@@ -13,39 +13,39 @@
       "status": "ok"
     },
     "performance": {
-      "tps_total": 1639.49,
-      "tps_non_vote": 1639.49,
+      "tps_total": 1525.43,
+      "tps_non_vote": 1525.43,
       "vote_share_pct": 0.0,
-      "avg_slot_time_secs": 0.2143,
-      "latest_sample_slot": 480916942,
+      "avg_slot_time_secs": 0.2149,
+      "latest_sample_slot": 481180424,
       "samples_used": 5,
-      "block_height": 458924208,
-      "current_slot": 480917048
+      "block_height": 459187677,
+      "current_slot": 481180638
     },
     "epoch": {
       "epoch": 1113,
-      "slot_index": 101048,
+      "slot_index": 364638,
       "slots_in_epoch": 432000,
-      "progress_pct": 23.39,
-      "eta_hours": 19.7,
-      "eta_basis_slot_secs": 0.2144,
-      "transaction_count": 570976808014
+      "progress_pct": 84.41,
+      "eta_hours": 4.0,
+      "eta_basis_slot_secs": 0.2152,
+      "transaction_count": 571058007281
     },
     "validators": {
-      "active_count": 638,
-      "delinquent_count": 44,
-      "delinquent_pct": 6.45,
-      "delinquent_stake_sol": 568139.9,
-      "delinquent_stake_pct": 0.137,
-      "total_active_stake_sol": 414064688.16,
+      "active_count": 637,
+      "delinquent_count": 45,
+      "delinquent_pct": 6.6,
+      "delinquent_stake_sol": 489017.34,
+      "delinquent_stake_pct": 0.118,
+      "total_active_stake_sol": 414143810.72,
       "nakamoto_coefficient": 18,
       "median_commission": 5,
-      "zero_commission_count": 205,
+      "zero_commission_count": 203,
       "top_validators": [
         {
           "vote_account": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
           "stake_sol": 16370082.62,
-          "stake_pct": 3.954,
+          "stake_pct": 3.953,
           "commission": 0
         },
         {
@@ -69,13 +69,13 @@
         {
           "vote_account": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
           "stake_sol": 9970398.79,
-          "stake_pct": 2.408,
+          "stake_pct": 2.407,
           "commission": 0
         },
         {
           "vote_account": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
           "stake_sol": 8975460.34,
-          "stake_pct": 2.168,
+          "stake_pct": 2.167,
           "commission": 7
         },
         {
@@ -99,15 +99,15 @@
         {
           "vote_account": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
           "stake_sol": 6470767.93,
-          "stake_pct": 1.563,
+          "stake_pct": 1.562,
           "commission": 5
         }
       ]
     },
     "supply": {
-      "total_sol": 639194722.21,
-      "circulating_sol": 594327016.73,
-      "non_circulating_sol": 44867705.49,
+      "total_sol": 639194500.92,
+      "circulating_sol": 594326793.57,
+      "non_circulating_sol": 44867707.35,
       "circulating_pct": 92.98
     },
     "transaction_fees": {
@@ -126,8 +126,8 @@
       "label": "SPL Token program",
       "balance_sol": 0.2712,
       "recent_signature_count": 10,
-      "latest_signature": "MopNN4WXZa3sL13zmQ2xnssPZpyFUFKm6ze9zzzmEkrTynaGwFFTLAiyX4UWSApbtT3jhz4Z2eWw3rTC6KVgGJv",
-      "latest_block_time": 1797145421,
+      "latest_signature": "46mnNS7Vu38LXC5eErLgqcJg74MRSsEQLFXZzrZ9keuTzteUhG4AbgzAiJUiSesBDCpTU1rGedD7ykmaNLkxB4GS",
+      "latest_block_time": 1797202032,
       "errors_in_recent": 5
     },
     "activity": {
@@ -136,75 +136,75 @@
   },
   "market": {
     "price": {
-      "usd": 57.92,
-      "change_24h_pct": 0.12,
-      "market_cap_usd": 34421102218.40569,
-      "volume_24h_usd": 1753001759.0860865,
+      "usd": 57.56,
+      "change_24h_pct": -0.18,
+      "market_cap_usd": 34204191891.256836,
+      "volume_24h_usd": 1710142541.0515826,
       "source": "coingecko"
     },
     "tvl": {
-      "tvl_usd": 4057111004.56,
+      "tvl_usd": 4045286775.42,
       "rank_by_tvl": 2,
-      "share_of_all_chains_pct": 6.75,
+      "share_of_all_chains_pct": 6.79,
       "source": "defillama"
     },
     "dex_volume": {
-      "volume_24h_usd": 888286320.38,
-      "volume_7d_usd": 7577841107.590001,
-      "change_24h_pct": -19.81,
+      "volume_24h_usd": 684138301.38,
+      "volume_7d_usd": 7891226248.590001,
+      "change_24h_pct": -38.24,
       "protocol_count": 154,
       "top_dexes": [
-        {
-          "name": "BisonFi",
-          "volume_24h_usd": 131164519
-        },
-        {
-          "name": "Meteora DLMM",
-          "volume_24h_usd": 116493706
-        },
         {
           "name": "PumpSwap",
           "volume_24h_usd": 109949965
         },
         {
+          "name": "Orca DEX",
+          "volume_24h_usd": 89628192
+        },
+        {
           "name": "Raydium AMM",
-          "volume_24h_usd": 90290598
+          "volume_24h_usd": 87963418
         },
         {
           "name": "pump.fun",
-          "volume_24h_usd": 84868579
+          "volume_24h_usd": 82765820
+        },
+        {
+          "name": "BisonFi",
+          "volume_24h_usd": 77095378
         }
       ],
       "source": "defillama"
     },
     "stablecoins": {
-      "total_usd": 12965744393.0,
+      "total_usd": 12986809619.56,
       "by_peg": {
-        "peggedUSD": 12867814525.0,
-        "peggedEUR": 95112005.77,
-        "peggedJPY": 42.19,
-        "peggedCHF": 1142225.27,
-        "peggedAUD": 271981.07,
-        "peggedGBP": 482296.28,
+        "peggedUSD": 12888916242.93,
+        "peggedEUR": 95085811.77,
+        "peggedJPY": 41.92,
+        "peggedCHF": 1141898.34,
+        "peggedAUD": 261516.77,
+        "peggedGBP": 482260.54,
         "peggedTRY": 157649.48,
-        "peggedCAD": 71825.01,
+        "peggedCAD": 71793.38,
         "peggedKRW": 0.7,
         "peggedCOP": 4278.51,
         "peggedMXN": 496030.65,
-        "peggedREAL": 191533.07
+        "peggedREAL": 192094.58
       },
       "source": "defillama"
     },
     "fees": {
-      "rev_24h_usd": 341676,
+      "rev_24h_usd": 339353,
       "network_fees_24h_usd": 256281,
-      "mev_tips_24h_usd": 85395,
-      "mev_share_of_rev_pct": 24.99,
-      "rev_annualised_usd": 124711740,
+      "mev_tips_24h_usd": 83072,
+      "mev_share_of_rev_pct": 24.48,
+      "rev_annualised_usd": 123863845,
       "mev_breakdown": [
         {
           "name": "Jito MEV Tips",
-          "tips_24h_usd": 77347
+          "tips_24h_usd": 75024
         },
         {
           "name": "Harmonic",
@@ -215,10 +215,10 @@
           "tips_24h_usd": 1382
         }
       ],
-      "app_fees_24h_usd": 7918332.53,
-      "app_fees_7d_usd": 43710390.48000003,
-      "app_fees_30d_usd": 222721104.54000023,
-      "app_fees_change_24h_pct": -13.51,
+      "app_fees_24h_usd": 7802955.18,
+      "app_fees_7d_usd": 44568191.22000003,
+      "app_fees_30d_usd": 223578976.79000023,
+      "app_fees_change_24h_pct": -14.78,
       "protocol_count": 418,
       "top_fee_earning_apps": [
         {
@@ -235,83 +235,90 @@
         },
         {
           "name": "Axiom",
-          "fees_24h_usd": 362992
+          "fees_24h_usd": 284918
         },
         {
-          "name": "Meteora DLMM",
-          "fees_24h_usd": 305638
+          "name": "Solana",
+          "fees_24h_usd": 256281
         }
       ],
       "note": "REV = network fees (DeFiLlama 'Chain' category) + out-of-protocol MEV tips ('MEV' category). app_fees is the separate, much larger figure for fees earned by applications on Solana.",
       "source": "defillama"
     },
     "tokenized_assets": {
-      "total_rwa_usd": 254389835.66,
-      "protocol_count": 9,
+      "total_rwa_usd": 284678087.58,
+      "protocol_count": 10,
       "equities_usd": 0,
       "equities_share_pct": 0.0,
       "equity_protocols": [],
       "top_protocols": [
         {
           "name": "Huma",
-          "tvl_usd": 247116487.0,
-          "change_24h_pct": 0.063,
+          "tvl_usd": 247133196.57,
+          "change_24h_pct": 0.025,
+          "category": "RWA",
+          "is_equity": false
+        },
+        {
+          "name": "Ethena USDtb",
+          "tvl_usd": 30259370.76,
+          "change_24h_pct": 9.411,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "Mansory",
-          "tvl_usd": 2209720.98,
-          "change_24h_pct": 0.334,
+          "tvl_usd": 2201525.61,
+          "change_24h_pct": -0.168,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "Exceed Finance exUSDC",
-          "tvl_usd": 1898573.8,
-          "change_24h_pct": 0.037,
+          "tvl_usd": 1898923.67,
+          "change_24h_pct": 0.034,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "International Stable Currency",
-          "tvl_usd": 1415751.91,
-          "change_24h_pct": -0.805,
+          "tvl_usd": 1435779.09,
+          "change_24h_pct": 1.84,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "Byzanlink RWA Markets",
-          "tvl_usd": 961793.86,
+          "tvl_usd": 961798.47,
           "change_24h_pct": 0.002,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "Solayer USD",
-          "tvl_usd": 634892.37,
-          "change_24h_pct": 0.0,
+          "tvl_usd": 634898.59,
+          "change_24h_pct": 0.002,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "Credible Finance",
-          "tvl_usd": 141425.12,
-          "change_24h_pct": -0.0,
+          "tvl_usd": 141404.25,
+          "change_24h_pct": -0.011,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "TruCore",
-          "tvl_usd": 11189.62,
-          "change_24h_pct": 0.001,
+          "tvl_usd": 11189.57,
+          "change_24h_pct": 0.004,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "Credix",
           "tvl_usd": 1.0,
-          "change_24h_pct": -0.0,
+          "change_24h_pct": 0.0,
           "category": "RWA",
           "is_equity": false
         }
@@ -2081,7 +2088,7 @@
     "active_on_mainnet": 23,
     "pending_on_mainnet": 12,
     "cluster_versions": {
-      "mainnet": "4.5.0-rc.1",
+      "mainnet": "4.5.0",
       "testnet": "4.5.0",
       "devnet": "4.5.0"
     },
@@ -2294,39 +2301,39 @@
     "posts": [
       {
         "handle": "solana",
-        "text": "\ud83c\udfc6 $100K+ in prizes. Long Tail, a @solana hackathon by @coingecko_api & @superteam is open. Two weeks to build, 1 to 15 Dec: \u2022 $25K USDC + $84K in API prizes \u2022 4 tracks: Consumer Apps, AI Agents, Trading, & Analytics \u2022 Free API access for b\u2026",
-        "created_at": "Sat Dec 05 08:07:53 +0000 2026",
-        "url": "https://x.com/solana/status/2129125593220370927"
+        "text": "The @WSOP Solana Showdown in the Bahamas came down to the river See you at the next table \u2660\ufe0f\u2665\ufe0f\u2663\ufe0f\u2666\ufe0f https://t.co/ooWmLAd7JY",
+        "created_at": "Sun Dec 13 17:45:00 +0000 2026",
+        "url": "https://x.com/solana/status/2132169931764699302"
       },
       {
         "handle": "solana",
-        "text": "https://t.co/o0fbQ7r8JG",
-        "created_at": "Sat Dec 05 06:12:34 +0000 2026",
-        "url": "https://x.com/solana/status/2129096571719680467"
+        "text": "Solana went all in this week, from the poker tables with WSOP to a Swiss private bank that piloted two tokenized trades. A new working group also assembled to put a date on post-quantum Solana. Here's everything that happened: \ud83d\udcf0 Headline N\u2026",
+        "created_at": "Sun Dec 13 14:30:01 +0000 2026",
+        "url": "https://x.com/solana/status/2132120864204419174"
       },
       {
         "handle": "solana",
-        "text": "How Solana is going post-quantum https://t.co/vNh0lR85Za",
-        "created_at": "Sat Dec 05 06:12:33 +0000 2026",
-        "url": "https://x.com/solana/status/2129096568611672422"
+        "text": "Poker pros Kristen and Alex Foxen on why Solana is a no-brainer \"It's such a no-brainer for poker. There are large amounts of money being moved around, and this is such a good solution. As a poker player, it makes it so much easier.\" \"The \u2026",
+        "created_at": "Sun Dec 13 11:58:22 +0000 2026",
+        "url": "https://x.com/solana/status/2132082699141792087"
+      },
+      {
+        "handle": "solana",
+        "text": "FUN FACT: @solana has led all chains in weekly gacha spend for 40 consecutive weeks and 45 out of 50 weeks so far in 2026. https://t.co/XcvBohz8f0",
+        "created_at": "Sat Dec 12 17:14:43 +0000 2026",
+        "url": "https://x.com/solana/status/2131799925516275891"
+      },
+      {
+        "handle": "solanalabs",
+        "text": "NEW: @solanamobile adds another $16K+ to the Long Tail hackathon prize pool! \ud83d\udd25 Compete for a share of $125K+ in prizes, including cash, Seeker phones & @coingecko_api plans.\ud83d\udc47",
+        "created_at": "Fri Dec 04 17:24:55 +0000 2026",
+        "url": "https://x.com/solanalabs/status/2128903386502467784"
       },
       {
         "handle": "solanalabs",
         "text": "We\u2019re joining the Long Tail Hackathon with @coingecko_api and @SuperteamEarn \ud83d\udcf1 A dedicated Seeker track with $16K+ in prizes across 5 winners, challenging builders to create mobile apps for the Solana dApp Store. Submissions close December\u2026",
         "created_at": "Fri Dec 04 17:10:28 +0000 2026",
         "url": "https://x.com/solanalabs/status/2128899749663170836"
-      },
-      {
-        "handle": "solanalabs",
-        "text": "Solana Mobile (@solanamobile) joins the Long Tail hackathon \ud83d\udcf1 New track, +$16,442 in prizes across 5 winners: \u2705 $6,250 USDC \u2705 8 Seeker phones \u2705 $6,192 in Coingecko API plans The hackathon prize pool is now $125K+ across 5 tracks. Submissio\u2026",
-        "created_at": "Fri Dec 04 17:00:55 +0000 2026",
-        "url": "https://x.com/solanalabs/status/2128897347157676291"
-      },
-      {
-        "handle": "solana",
-        "text": "NEW: Solana protocol developers will bring post-quantum asset security to Solana mainnet by March 31, 2027. Simply put: Assets on Solana are safe today against known attacks, and will be secured with post-quantum cryptography by the end of\u2026",
-        "created_at": "Thu Dec 03 07:35:51 +0000 2026",
-        "url": "https://x.com/solana/status/2128392754850054634"
       },
       {
         "handle": "solanalabs",
@@ -2355,16 +2362,23 @@
     {
       "metric": "rwa_total_usd",
       "severity": "critical",
-      "message": "rwa_total_usd is 3.5 sigma below its 288-point mean",
-      "value": 254389835.66,
-      "expected": 563972792.4902
+      "message": "rwa_total_usd is 3.1 sigma below its 288-point mean",
+      "value": 284678087.58,
+      "expected": 562776768.1608
     },
     {
       "metric": "delinquent_pct",
       "severity": "warning",
-      "message": "delinquent_pct is 6.45 (elevated above 5.0)",
-      "value": 6.45,
+      "message": "delinquent_pct is 6.6 (elevated above 5.0)",
+      "value": 6.6,
       "expected": "< 5.0"
+    },
+    {
+      "metric": "price_usd",
+      "severity": "warning",
+      "message": "price_usd is 2.0 sigma below its 288-point mean",
+      "value": 57.56,
+      "expected": 92.4376
     }
   ]
 }

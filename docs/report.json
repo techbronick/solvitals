@@ -1,11 +1,11 @@
 {
-  "captured_at": "2026-12-18 23:13:32",
+  "captured_at": "2026-12-19 02:06:50",
   "generator": "solvitals/1.0.0",
   "chain": {
     "slot_timing": {
-      "measured_slot_time_secs": 0.2172,
+      "measured_slot_time_secs": 0.2182,
       "target_slot_time_secs": 0.4,
-      "deviation_from_target_pct": -45.7,
+      "deviation_from_target_pct": -45.45,
       "slots_spanned": 5000,
       "method": "getBlockTime"
     },
@@ -13,34 +13,34 @@
       "status": "ok"
     },
     "performance": {
-      "tps_total": 2673.99,
-      "tps_non_vote": 2673.99,
+      "tps_total": 1646.96,
+      "tps_non_vote": 1646.96,
       "vote_share_pct": 0.0,
-      "avg_slot_time_secs": 0.2171,
-      "latest_sample_slot": 483182048,
+      "avg_slot_time_secs": 0.2188,
+      "latest_sample_slot": 483230099,
       "samples_used": 5,
-      "block_height": 461183994,
-      "current_slot": 483182265
+      "block_height": 461231853,
+      "current_slot": 483230124
     },
     "epoch": {
       "epoch": 1118,
-      "slot_index": 206265,
+      "slot_index": 254125,
       "slots_in_epoch": 432000,
-      "progress_pct": 47.75,
-      "eta_hours": 13.6,
-      "eta_basis_slot_secs": 0.2172,
-      "transaction_count": 571839640315
+      "progress_pct": 58.83,
+      "eta_hours": 10.8,
+      "eta_basis_slot_secs": 0.2182,
+      "transaction_count": 571859286920
     },
     "validators": {
-      "active_count": 639,
-      "delinquent_count": 45,
-      "delinquent_pct": 6.58,
-      "delinquent_stake_sol": 49735.73,
+      "active_count": 640,
+      "delinquent_count": 44,
+      "delinquent_pct": 6.43,
+      "delinquent_stake_sol": 49734.23,
       "delinquent_stake_pct": 0.012,
-      "total_active_stake_sol": 412950761.7,
+      "total_active_stake_sol": 412950763.2,
       "nakamoto_coefficient": 18,
       "median_commission": 5,
-      "zero_commission_count": 207,
+      "zero_commission_count": 206,
       "top_validators": [
         {
           "vote_account": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
@@ -105,9 +105,9 @@
       ]
     },
     "supply": {
-      "total_sol": 639495617.06,
-      "circulating_sol": 595703366.43,
-      "non_circulating_sol": 43792250.63,
+      "total_sol": 639495562.48,
+      "circulating_sol": 595703341.44,
+      "non_circulating_sol": 43792221.04,
       "circulating_pct": 93.15
     },
     "transaction_fees": {
@@ -126,9 +126,9 @@
       "label": "SPL Token program",
       "balance_sol": 0.2712,
       "recent_signature_count": 10,
-      "latest_signature": "3RMuiJCs8hZxCuuFDevgQsvEpJF3CYLaTwhJJcqADkX1GihXmARBURN32Nx3WutK9F5BLAk5dHBKPQVq63FC7c8n",
-      "latest_block_time": 1797635620,
-      "errors_in_recent": 5
+      "latest_signature": "YA963oUUcLxPFU3GDeGXJCh8Jh3noC9VsWtAV5zWi88ZMofgYeavsmiMgzVzcEHzH9fWTJYrNHcjegq7zsjgHen",
+      "latest_block_time": 1797646018,
+      "errors_in_recent": 7
     },
     "activity": {
       "error": "no blocks could be sampled"
@@ -136,31 +136,31 @@
   },
   "market": {
     "price": {
-      "usd": 57.64,
-      "change_24h_pct": 1.05,
-      "market_cap_usd": 34341093810.0029,
-      "volume_24h_usd": 2999970381.0207024,
+      "usd": 59.61,
+      "change_24h_pct": 6.52,
+      "market_cap_usd": 35490830582.25172,
+      "volume_24h_usd": 3286537815.430815,
       "source": "coingecko"
     },
     "tvl": {
-      "tvl_usd": 3998031008.97,
+      "tvl_usd": 4039663524.01,
       "rank_by_tvl": 2,
-      "share_of_all_chains_pct": 6.69,
+      "share_of_all_chains_pct": 6.7,
       "source": "defillama"
     },
     "dex_volume": {
-      "volume_24h_usd": 1067263875.59,
-      "volume_7d_usd": 6767359720.489999,
-      "change_24h_pct": -7.21,
+      "volume_24h_usd": 1071506003.6699998,
+      "volume_7d_usd": 6186872983.91,
+      "change_24h_pct": 0.4,
       "protocol_count": 159,
       "top_dexes": [
         {
           "name": "Orca DEX",
-          "volume_24h_usd": 147312865
+          "volume_24h_usd": 162565628
         },
         {
           "name": "Raydium AMM",
-          "volume_24h_usd": 138259172
+          "volume_24h_usd": 138567909
         },
         {
           "name": "BisonFi",
@@ -172,73 +172,73 @@
         },
         {
           "name": "PumpSwap",
-          "volume_24h_usd": 111128732
+          "volume_24h_usd": 102089364
         }
       ],
       "source": "defillama"
     },
     "stablecoins": {
-      "total_usd": 12566578050.34,
+      "total_usd": 12620968461.03,
       "by_peg": {
-        "peggedUSD": 12460805793.1,
-        "peggedEUR": 98737115.84,
-        "peggedJPY": 44.97,
-        "peggedCHF": 1140643.6,
-        "peggedAUD": 264250.91,
-        "peggedGBP": 461474.5,
-        "peggedTRY": 156849.95,
-        "peggedCAD": 72167.59,
+        "peggedUSD": 12515940744.68,
+        "peggedEUR": 97994463.06,
+        "peggedJPY": 45.29,
+        "peggedCHF": 1139466.07,
+        "peggedAUD": 263964.25,
+        "peggedGBP": 461541.44,
+        "peggedTRY": 156910.84,
+        "peggedCAD": 72176.3,
         "peggedKRW": 0.7,
-        "peggedCOP": 4338.75,
-        "peggedMXN": 493356.39,
-        "peggedREAL": 173995.69,
-        "peggedZAR": 4018777.4,
-        "peggedNGN": 80546.17,
-        "peggedMYR": 168694.77
+        "peggedCOP": 4321.75,
+        "peggedMXN": 493140.1,
+        "peggedREAL": 174071.62,
+        "peggedZAR": 4018369.79,
+        "peggedNGN": 80547.21,
+        "peggedMYR": 168697.94
       },
       "source": "defillama"
     },
     "fees": {
-      "rev_24h_usd": 414273,
-      "network_fees_24h_usd": 321059,
-      "mev_tips_24h_usd": 93214,
-      "mev_share_of_rev_pct": 22.5,
-      "rev_annualised_usd": 151209645,
+      "rev_24h_usd": 395747,
+      "network_fees_24h_usd": 305717,
+      "mev_tips_24h_usd": 90030,
+      "mev_share_of_rev_pct": 22.75,
+      "rev_annualised_usd": 144447655,
       "mev_breakdown": [
         {
           "name": "Jito MEV Tips",
-          "tips_24h_usd": 84933
+          "tips_24h_usd": 81605
         },
         {
           "name": "Harmonic",
-          "tips_24h_usd": 7085
+          "tips_24h_usd": 7102
         },
         {
           "name": "bloXroute",
-          "tips_24h_usd": 1196
+          "tips_24h_usd": 1323
         }
       ],
-      "app_fees_24h_usd": 6127752.329999997,
-      "app_fees_7d_usd": 40791985.44000006,
-      "app_fees_30d_usd": 209647059.00000012,
-      "app_fees_change_24h_pct": 1,
+      "app_fees_24h_usd": 6361470.429999997,
+      "app_fees_7d_usd": 39634189.13000003,
+      "app_fees_30d_usd": 203900355.41999996,
+      "app_fees_change_24h_pct": 3.81,
       "protocol_count": 424,
       "top_fee_earning_apps": [
         {
           "name": "PumpSwap",
-          "fees_24h_usd": 1251184
+          "fees_24h_usd": 1210058
         },
         {
           "name": "pump.fun",
-          "fees_24h_usd": 1079481
+          "fees_24h_usd": 1078318
         },
         {
           "name": "Collector Crypt",
-          "fees_24h_usd": 351542
+          "fees_24h_usd": 359139
         },
         {
           "name": "Solana",
-          "fees_24h_usd": 321059
+          "fees_24h_usd": 305717
         },
         {
           "name": "Axiom",
@@ -2304,39 +2304,39 @@
     "posts": [
       {
         "handle": "solana",
-        "text": "Malcolm Clarke, Head of Digital Assets at Western Union, on why they picked Solana. Full episode with @RealVision https://t.co/jegY3YUpnL",
-        "created_at": "Wed Dec 16 11:30:02 +0000 2026",
-        "url": "https://x.com/solana/status/2133162731142619540"
+        "text": "The future is 24/7/365 global financial markets",
+        "created_at": "Sat Dec 19 00:04:05 +0000 2026",
+        "url": "https://x.com/solana/status/2134077270037864880"
       },
       {
         "handle": "solana",
-        "text": "Not just a chain, an ecosystem \ud83e\udd1d https://t.co/qbtRwM5bbo",
-        "created_at": "Wed Dec 16 11:30:01 +0000 2026",
-        "url": "https://x.com/solana/status/2133162730844778925"
+        "text": "\ud83d\udd25 INTERESTING: The Solana vs. Ethereum debate has never mattered, says @backpack CEO @armaniferrante in an interview with @itsciaranlyons on #ChainReaction. He says the focus should always be on building great products that users love. htt\u2026",
+        "created_at": "Fri Dec 18 22:01:44 +0000 2026",
+        "url": "https://x.com/solana/status/2134046479899660561"
       },
       {
         "handle": "solana",
-        "text": "https://t.co/n0roAoBQlK",
-        "created_at": "Wed Dec 16 07:45:00 +0000 2026",
-        "url": "https://x.com/solana/status/2133106101243576609"
+        "text": "We asked @Backpack\u2019s @armaniferrante what he thinks is the biggest unlock to changing how global financial markets move. https://t.co/G9tbDw9oYm",
+        "created_at": "Fri Dec 18 15:17:18 +0000 2026",
+        "url": "https://x.com/solana/status/2133944702957133977"
+      },
+      {
+        "handle": "solana",
+        "text": "Solana Stories: Coingecko @coingecko started in a coffee shop in Malaysia. Today it tracks 50 million tokens, and 39% of them are on Solana. https://t.co/YgZoQvuPm8",
+        "created_at": "Fri Dec 18 08:00:05 +0000 2026",
+        "url": "https://x.com/solana/status/2133834672224301370"
       },
       {
         "handle": "solanalabs",
-        "text": "[LIVE] Why Ledger Partnered With Solana Mobile: Ian Rogers on Ledger Atom & more https://t.co/BBSYRyis8w",
-        "created_at": "Tue Dec 15 16:10:31 +0000 2026",
-        "url": "https://x.com/solanalabs/status/2132870930657665211"
-      },
-      {
-        "handle": "solana",
-        "text": "Shopping got optimized until the excitement was gone. @Beezie is bringing the thrill of discovery back with claw machines full of real collectibles, from Pokemon cards to luxury handbags, vaulted physically and owned onchain. All on Solana\u2026",
-        "created_at": "Tue Dec 15 13:30:01 +0000 2026",
-        "url": "https://x.com/solana/status/2132830538113146925"
+        "text": "Give the gift of Solana Seeker this holiday szn \ud83c\udf81 Seeker is 50% off for a limited time December 17 to January 1 https://t.co/UNjxVcTsRR https://t.co/8B69gMWTsR",
+        "created_at": "Thu Dec 17 18:57:05 +0000 2026",
+        "url": "https://x.com/solanalabs/status/2133637624112017644"
       },
       {
         "handle": "solanalabs",
-        "text": "NEW: @solanamobile adds another $16K+ to the Long Tail hackathon prize pool! \ud83d\udd25 Compete for a share of $125K+ in prizes, including cash, Seeker phones & @coingecko_api plans.\ud83d\udc47",
-        "created_at": "Fri Dec 04 17:24:55 +0000 2026",
-        "url": "https://x.com/solanalabs/status/2128903386502467784"
+        "text": "1,850+ apps in the Solana dApp Store. Where do you start? Next time you're seeking, take a look at Apps for You in Seed Vault Wallet. You might find your next favorite app there. Here's what happened on Seeker this month \ud83d\udc47 Headline News \ud83d\udcf0 \u2026",
+        "created_at": "Wed Dec 16 17:04:34 +0000 2026",
+        "url": "https://x.com/solanalabs/status/2133246920563007584"
       },
       {
         "handle": "solanalabs",
@@ -2365,8 +2365,8 @@
     {
       "metric": "delinquent_pct",
       "severity": "warning",
-      "message": "delinquent_pct is 6.58 (elevated above 5.0)",
-      "value": 6.58,
+      "message": "delinquent_pct is 6.43 (elevated above 5.0)",
+      "value": 6.43,
       "expected": "< 5.0"
     },
     {
@@ -2374,7 +2374,7 @@
       "severity": "warning",
       "message": "rwa_total_usd is 2.4 sigma below its 288-point mean",
       "value": 285376523.51,
-      "expected": 546284446.6015
+      "expected": 545206644.4248
     }
   ]
 }

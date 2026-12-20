@@ -1,6 +1,6 @@
 # Solana Ecosystem Report
 
-Generated 2026-12-20 02:09:03 UTC by SolVitals.
+Generated 2026-12-20 07:59:01 UTC by SolVitals.
 
 ## Alerts
 
@@ -11,20 +11,20 @@ Generated 2026-12-20 02:09:03 UTC by SolVitals.
 
 | Metric | Value |
 | --- | --- |
-| Non-vote TPS | 1,893.84 |
-| Total TPS (incl. votes) | 1,893.84 |
+| Non-vote TPS | 953.35 |
+| Total TPS (incl. votes) | 953.35 |
 | Vote share of transactions | 0.00% |
 | Average slot time | 0.2152 s |
-| Current slot | 483,629,651 |
-| Block height | 461,631,296 |
+| Current slot | 483,726,741 |
+| Block height | 461,728,357 |
 
 _Non-vote TPS is the figure that reflects user activity; consensus votes are transactions on Solana and inflate the raw count._
 
 ## Epoch
 
-Epoch **1119** — 51.31% complete (`##########..........`), ~12.6 hours remaining.
+Epoch **1119** — 73.78% complete (`###############.....`), ~6.8 hours remaining.
 
-Slot 221,651 of 432,000. Lifetime transaction count: 571,984,884,320.
+Slot 318,742 of 432,000. Lifetime transaction count: 572,010,544,509.
 
 ## Transaction costs and slot timing
 
@@ -77,27 +77,27 @@ _The Nakamoto coefficient is the number of validators that would need to collude
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $59.82 (up 0.32%) |
-| Market cap | $35.65B |
-| DeFi TVL | $4.10B |
+| SOL price | $59.71 (down 0.78%) |
+| Market cap | $35.58B |
+| DeFi TVL | $4.08B |
 | TVL rank across chains | 2 |
-| DEX volume (24h) | $915.53M (down 9.76%) |
-| Stablecoin supply | $12.62B |
+| DEX volume (24h) | $915.50M (down 9.76%) |
+| Stablecoin supply | $12.44B |
 
 ### Real Economic Value (REV)
 
 | Component | 24h |
 | --- | --- |
-| **REV (total)** | **$341.93K** |
+| **REV (total)** | **$339.55K** |
 | Network fees | $268.14K |
-| MEV tips (out-of-protocol) | $73.78K (21.58% of REV) |
-| Annualised REV run-rate | $124.80M |
+| MEV tips (out-of-protocol) | $71.41K (21.03% of REV) |
+| Annualised REV run-rate | $123.94M |
 
 _REV is what the **network** captures. It is a different and much smaller figure than fees earned by applications built on Solana, which follow separately -- conflating the two overstates REV by more than 10x._
 
 | MEV source | Tips (24h) |
 | --- | --- |
-| Jito MEV Tips | $66.33K |
+| Jito MEV Tips | $63.95K |
 | Harmonic | $6.38K |
 | bloXroute | $1.08K |
 
@@ -115,9 +115,9 @@ Fees earned by the 426 applications built on Solana -- DEXes, launchpads, wallet
 | --- | --- |
 | PumpSwap | $1.01M |
 | pump.fun | $923.57K |
+| Collector Crypt | $338.80K |
 | Solana | $268.14K |
 | Axiom | $257.73K |
-| Jupiter Lend | $237.50K |
 
 ## Tokenized assets
 
@@ -147,14 +147,14 @@ Fees earned by the 426 applications built on Solana -- DEXes, launchpads, wallet
 | DEX | Volume (24h) |
 | --- | --- |
 | BisonFi | $113.79M |
-| Orca DEX | $111.28M |
-| Raydium AMM | $108.22M |
 | PumpSwap | $100.89M |
+| Orca DEX | $95.86M |
+| Raydium AMM | $93.27M |
 | pump.fun | $88.66M |
 
 ## Supply
 
-Circulating 595,858,270 SOL of 639,556,035 total (93.17%).
+Circulating 595,858,198 SOL of 639,555,965 total (93.17%).
 
 ## Ecosystem growth (solana.com/data)
 

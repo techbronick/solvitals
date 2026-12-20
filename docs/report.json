@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-20 02:09:03",
+  "captured_at": "2026-12-20 07:59:01",
   "generator": "solvitals/1.0.0",
   "chain": {
     "slot_timing": {
@@ -13,23 +13,23 @@
       "status": "ok"
     },
     "performance": {
-      "tps_total": 1893.84,
-      "tps_non_vote": 1893.84,
+      "tps_total": 953.35,
+      "tps_non_vote": 953.35,
       "vote_share_pct": 0.0,
       "avg_slot_time_secs": 0.2152,
-      "latest_sample_slot": 483629561,
+      "latest_sample_slot": 483726667,
       "samples_used": 5,
-      "block_height": 461631296,
-      "current_slot": 483629651
+      "block_height": 461728357,
+      "current_slot": 483726741
     },
     "epoch": {
       "epoch": 1119,
-      "slot_index": 221651,
+      "slot_index": 318742,
       "slots_in_epoch": 432000,
-      "progress_pct": 51.31,
-      "eta_hours": 12.6,
+      "progress_pct": 73.78,
+      "eta_hours": 6.8,
       "eta_basis_slot_secs": 0.2156,
-      "transaction_count": 571984884320
+      "transaction_count": 572010544509
     },
     "validators": {
       "active_count": 637,
@@ -105,9 +105,9 @@
       ]
     },
     "supply": {
-      "total_sol": 639556035.37,
-      "circulating_sol": 595858270.03,
-      "non_circulating_sol": 43697765.33,
+      "total_sol": 639555964.61,
+      "circulating_sol": 595858198.32,
+      "non_circulating_sol": 43697766.29,
       "circulating_pct": 93.17
     },
     "transaction_fees": {
@@ -126,8 +126,8 @@
       "label": "SPL Token program",
       "balance_sol": 0.2712,
       "recent_signature_count": 10,
-      "latest_signature": "34kTtwGW2fgrpmpaKVY71tx9GwWNZWj9U4o9RtvWUbyhDrAKfQU3yAYBLMyHMR4omaAKq6adb9YLiTK5uzhE6ZWQ",
-      "latest_block_time": 1797732551,
+      "latest_signature": "5GxkGH7qpCXrNVJPXzj45sRUfpa2GSYPkLZSd8CfpJ2UCGzLes3zws4J32BCcPha3HdB9eovZs5cJJ7uJvLa3qBB",
+      "latest_block_time": 1797753551,
       "errors_in_recent": 3
     },
     "activity": {
@@ -136,21 +136,21 @@
   },
   "market": {
     "price": {
-      "usd": 59.82,
-      "change_24h_pct": 0.32,
-      "market_cap_usd": 35648180557.999245,
-      "volume_24h_usd": 2057098715.2542596,
+      "usd": 59.71,
+      "change_24h_pct": -0.78,
+      "market_cap_usd": 35579565254.21829,
+      "volume_24h_usd": 1698791308.7263749,
       "source": "coingecko"
     },
     "tvl": {
-      "tvl_usd": 4098066103.19,
+      "tvl_usd": 4076358081.84,
       "rank_by_tvl": 2,
       "share_of_all_chains_pct": 6.74,
       "source": "defillama"
     },
     "dex_volume": {
-      "volume_24h_usd": 915525682.72,
-      "volume_7d_usd": 6410826002.16,
+      "volume_24h_usd": 915496950.72,
+      "volume_7d_usd": 6410878046.16,
       "change_24h_pct": -9.76,
       "protocol_count": 159,
       "top_dexes": [
@@ -159,16 +159,16 @@
           "volume_24h_usd": 113790518
         },
         {
+          "name": "PumpSwap",
+          "volume_24h_usd": 100889866
+        },
+        {
           "name": "Orca DEX",
-          "volume_24h_usd": 111281380
+          "volume_24h_usd": 95855657
         },
         {
           "name": "Raydium AMM",
-          "volume_24h_usd": 108215713
-        },
-        {
-          "name": "PumpSwap",
-          "volume_24h_usd": 100889866
+          "volume_24h_usd": 93267620
         },
         {
           "name": "pump.fun",
@@ -178,36 +178,36 @@
       "source": "defillama"
     },
     "stablecoins": {
-      "total_usd": 12620019744.19,
+      "total_usd": 12438124351.0,
       "by_peg": {
-        "peggedUSD": 12514846379.33,
-        "peggedEUR": 98137281.05,
-        "peggedJPY": 45.5,
-        "peggedCHF": 1140142.35,
-        "peggedAUD": 263868.88,
-        "peggedGBP": 461150.1,
-        "peggedTRY": 156475.45,
-        "peggedCAD": 72569.68,
+        "peggedUSD": 12332965803.94,
+        "peggedEUR": 98128882.18,
+        "peggedJPY": 44.85,
+        "peggedCHF": 1138822.51,
+        "peggedAUD": 264012.05,
+        "peggedGBP": 461040.4,
+        "peggedTRY": 156473.62,
+        "peggedCAD": 72523.15,
         "peggedKRW": 0.7,
         "peggedCOP": 4322.67,
         "peggedMXN": 488855.16,
-        "peggedREAL": 172973.51,
-        "peggedZAR": 4026362.68,
-        "peggedNGN": 80545.61,
-        "peggedMYR": 168771.51
+        "peggedREAL": 173068.76,
+        "peggedZAR": 4021152.21,
+        "peggedNGN": 80543.79,
+        "peggedMYR": 168805.0
       },
       "source": "defillama"
     },
     "fees": {
-      "rev_24h_usd": 341927,
+      "rev_24h_usd": 339554,
       "network_fees_24h_usd": 268144,
-      "mev_tips_24h_usd": 73783,
-      "mev_share_of_rev_pct": 21.58,
-      "rev_annualised_usd": 124803355,
+      "mev_tips_24h_usd": 71410,
+      "mev_share_of_rev_pct": 21.03,
+      "rev_annualised_usd": 123937210,
       "mev_breakdown": [
         {
           "name": "Jito MEV Tips",
-          "tips_24h_usd": 66328
+          "tips_24h_usd": 63955
         },
         {
           "name": "Harmonic",
@@ -218,9 +218,9 @@
           "tips_24h_usd": 1080
         }
       ],
-      "app_fees_24h_usd": 5392770.879999999,
-      "app_fees_7d_usd": 39998438.04000002,
-      "app_fees_30d_usd": 199842980.92000002,
+      "app_fees_24h_usd": 5393197.4399999995,
+      "app_fees_7d_usd": 39999093.88000002,
+      "app_fees_30d_usd": 199844456.13,
       "app_fees_change_24h_pct": -16.05,
       "protocol_count": 426,
       "top_fee_earning_apps": [
@@ -233,16 +233,16 @@
           "fees_24h_usd": 923565
         },
         {
+          "name": "Collector Crypt",
+          "fees_24h_usd": 338803
+        },
+        {
           "name": "Solana",
           "fees_24h_usd": 268144
         },
         {
           "name": "Axiom",
           "fees_24h_usd": 257726
-        },
-        {
-          "name": "Jupiter Lend",
-          "fees_24h_usd": 237499
         }
       ],
       "note": "REV = network fees (DeFiLlama 'Chain' category) + out-of-protocol MEV tips ('MEV' category). app_fees is the separate, much larger figure for fees earned by applications on Solana.",
@@ -2374,7 +2374,7 @@
       "severity": "warning",
       "message": "rwa_total_usd is 2.2 sigma below its 288-point mean",
       "value": 285890957.07,
-      "expected": 538720773.6775
+      "expected": 537639522.7806
     }
   ]
 }

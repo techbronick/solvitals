@@ -1,30 +1,30 @@
 # Solana Ecosystem Report
 
-Generated 2026-12-21 00:49:17 UTC by SolVitals.
+Generated 2026-12-21 06:34:45 UTC by SolVitals.
 
 ## Alerts
 
-- [WARNING] **delinquent_pct** — delinquent_pct is 6.7 (elevated above 5.0)
-- [WARNING] **rwa_total_usd** — rwa_total_usd is 2.1 sigma below its 288-point mean
+- [WARNING] **delinquent_pct** — delinquent_pct is 6.55 (elevated above 5.0)
+- [WARNING] **rwa_total_usd** — rwa_total_usd is 2.0 sigma below its 288-point mean
 
 ## Network Performance
 
 | Metric | Value |
 | --- | --- |
-| Non-vote TPS | 1,572.86 |
-| Total TPS (incl. votes) | 1,572.86 |
+| Non-vote TPS | 1,192.94 |
+| Total TPS (incl. votes) | 1,192.94 |
 | Vote share of transactions | 0.00% |
 | Average slot time | 0.2165 s |
-| Current slot | 484,006,997 |
-| Block height | 462,008,565 |
+| Current slot | 484,102,740 |
+| Block height | 462,104,297 |
 
 _Non-vote TPS is the figure that reflects user activity; consensus votes are transactions on Solana and inflate the raw count._
 
 ## Epoch
 
-Epoch **1120** — 38.66% complete (`########............`), ~15.9 hours remaining.
+Epoch **1120** — 60.82% complete (`############........`), ~10.2 hours remaining.
 
-Slot 166,997 of 432,000. Lifetime transaction count: 572,096,546,598.
+Slot 262,741 of 432,000. Lifetime transaction count: 572,127,675,001.
 
 ## Transaction costs and slot timing
 
@@ -35,26 +35,26 @@ Slot 166,997 of 432,000. Lifetime transaction count: 572,096,546,598.
 | 95th percentile | 0 |
 | Slots needing no priority fee | 100.0% |
 | Median total fee (200k CU, 1 sig) | 5e-06 SOL |
-| Measured slot time (`getBlockTime`) | 0.2158 s |
-| Deviation from 0.4s target | -46.05% |
+| Measured slot time (`getBlockTime`) | 0.2172 s |
+| Deviation from 0.4s target | -45.7% |
 
 _Priority fees are per compute unit in micro-lamports. Median total assumes a 200k CU transaction with one signature._
 
 ### Watched account
 
-`TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA` (SPL Token program) — balance 0.2712 SOL, 10 recent signatures, 0 with errors.
+`TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA` (SPL Token program) — balance 0.2712 SOL, 10 recent signatures, 7 with errors.
 
 ## Validators
 
 | Metric | Value |
 | --- | --- |
-| Active validators | 641 |
-| Delinquent validators | 46 (6.70%) |
-| Stake held by delinquents | 230,792 SOL (0.056%) |
-| Total active stake | 413,238,428 SOL |
+| Active validators | 642 |
+| Delinquent validators | 45 (6.55%) |
+| Stake held by delinquents | 230,702 SOL (0.056%) |
+| Total active stake | 413,238,519 SOL |
 | Nakamoto coefficient | 18 |
 | Median commission | 5% |
-| Zero-commission validators | 205 |
+| Zero-commission validators | 204 |
 
 _The Nakamoto coefficient is the number of validators that would need to collude to control 33% of stake and halt consensus. Higher is more decentralised._
 
@@ -77,29 +77,29 @@ _The Nakamoto coefficient is the number of validators that would need to collude
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $58.91 (down 2.15%) |
-| Market cap | $35.10B |
-| DeFi TVL | $4.05B |
+| SOL price | $59.44 (down 0.20%) |
+| Market cap | $35.41B |
+| DeFi TVL | $4.04B |
 | TVL rank across chains | 2 |
-| DEX volume (24h) | $859.03M (up 0.45%) |
-| Stablecoin supply | $12.50B |
+| DEX volume (24h) | $884.52M (up 3.43%) |
+| Stablecoin supply | $12.51B |
 
 ### Real Economic Value (REV)
 
 | Component | 24h |
 | --- | --- |
-| **REV (total)** | **$344.87K** |
-| Network fees | $268.14K |
-| MEV tips (out-of-protocol) | $76.72K (22.25% of REV) |
-| Annualised REV run-rate | $125.88M |
+| **REV (total)** | **$333.84K** |
+| Network fees | $243.62K |
+| MEV tips (out-of-protocol) | $90.22K (27.03% of REV) |
+| Annualised REV run-rate | $121.85M |
 
 _REV is what the **network** captures. It is a different and much smaller figure than fees earned by applications built on Solana, which follow separately -- conflating the two overstates REV by more than 10x._
 
 | MEV source | Tips (24h) |
 | --- | --- |
-| Jito MEV Tips | $69.27K |
-| Harmonic | $6.38K |
-| bloXroute | $1.08K |
+| Jito MEV Tips | $83.92K |
+| Harmonic | $5.19K |
+| bloXroute | $1.11K |
 
 ### Application fees (distinct from REV)
 
@@ -107,23 +107,23 @@ Fees earned by the 426 applications built on Solana -- DEXes, launchpads, wallet
 
 | Window | Application fees |
 | --- | --- |
-| 24 hours | $5.11M (up 2.29%) |
-| 7 days | $36.94M |
-| 30 days | $193.66M |
+| 24 hours | $5.14M (up 2.96%) |
+| 7 days | $40.20M |
+| 30 days | $196.92M |
 
 | Top fee-earning app | Fees (24h) |
 | --- | --- |
-| PumpSwap | $1.01M |
-| pump.fun | $923.57K |
-| Solana | $268.14K |
-| Collector Crypt | $250.63K |
-| Jupiter Perpetual Exchange | $219.87K |
+| PumpSwap | $1.08M |
+| pump.fun | $904.02K |
+| Collector Crypt | $251.40K |
+| Solana | $243.62K |
+| Axiom | $209.81K |
 
 ## Tokenized assets
 
 | Metric | Value |
 | --- | --- |
-| Total tokenized RWA | $285.95M |
+| Total tokenized RWA | $285.91M |
 | Tokenized equities | $0 (0.0% of RWA) |
 | RWA protocols on Solana | 10 |
 
@@ -131,14 +131,14 @@ Fees earned by the 426 applications built on Solana -- DEXes, launchpads, wallet
 
 | Protocol | Value | Category |
 | --- | --- | --- |
-| Huma | $249.20M | RWA |
+| Huma | $249.19M | RWA |
 | Ethena USDtb | $30.27M | RWA |
 | Exceed Finance exUSDC | $2.45M | RWA |
-| Mansory | $2.26M | RWA |
-| Byzanlink RWA Markets | $964.73K | RWA |
-| Solayer USD | $626.51K | RWA |
+| Mansory | $2.23M | RWA |
+| Byzanlink RWA Markets | $964.78K | RWA |
+| Solayer USD | $626.55K | RWA |
 | Credible Finance | $97.33K | RWA |
-| International Stable Currency | $73.84K | RWA |
+| International Stable Currency | $73.82K | RWA |
 | TruCore | $11.26K | RWA |
 | Credix | $1 | RWA |
 
@@ -146,15 +146,15 @@ Fees earned by the 426 applications built on Solana -- DEXes, launchpads, wallet
 
 | DEX | Volume (24h) |
 | --- | --- |
-| Orca DEX | $135.84M |
-| Raydium AMM | $112.77M |
+| Orca DEX | $144.70M |
+| PumpSwap | $130.26M |
+| Raydium AMM | $115.05M |
 | BisonFi | $106.44M |
-| PumpSwap | $100.89M |
 | pump.fun | $74.97M |
 
 ## Supply
 
-Circulating 595,913,253 SOL of 639,616,569 total (93.17%).
+Circulating 595,913,168 SOL of 639,616,485 total (93.17%).
 
 ## Ecosystem growth (solana.com/data)
 
@@ -185,10 +185,10 @@ The same metric is published by multiple providers with different methodologies.
 
 ## Announcements from key accounts
 
-- **@solana** — The future is 24/7/365 global financial markets [(link)](https://x.com/solana/status/2134077270037864880)
-- **@solana** — 🔥 INTERESTING: The Solana vs. Ethereum debate has never mattered, says @backpack CEO @armaniferrante in an interview with @itsciaranlyons on #ChainReaction. He says the focus should always be on building great products that users love. htt… [(link)](https://x.com/solana/status/2134046479899660561)
-- **@solana** — We asked @Backpack’s @armaniferrante what he thinks is the biggest unlock to changing how global financial markets move. https://t.co/G9tbDw9oYm [(link)](https://x.com/solana/status/2133944702957133977)
-- **@solana** — Solana Stories: Coingecko @coingecko started in a coffee shop in Malaysia. Today it tracks 50 million tokens, and 39% of them are on Solana. https://t.co/YgZoQvuPm8 [(link)](https://x.com/solana/status/2133834672224301370)
+- **@solana** — https://t.co/rYTFPaMBQ6 [(link)](https://x.com/solana/status/2134896046207852580)
+- **@solana** — Tad Smith, CEO of @CandyDigital, on why they build on Solana: https://t.co/HHDOjsJqd3 [(link)](https://x.com/solana/status/2134830004530016590)
+- **@solana** — Just built a front end for this trending match-cut editing Drop your name, project, or ticker and download in MP4 Go: https://t.co/8RryXnhHaB https://t.co/1KSA7oqEMO [(link)](https://x.com/solana/status/2134759720686952794)
+- **@solana** — Private companies raising onchain, US small business credit, and World Series of Poker payouts all came to Solana in the same seven days, while tokenized stock holders passed 2.35M. Here’s what happened this week: 📰 Headline News - Solana … [(link)](https://x.com/solana/status/2134650036814488064)
 - **@solanalabs** — Give the gift of Solana Seeker this holiday szn 🎁 Seeker is 50% off for a limited time December 17 to January 1 https://t.co/UNjxVcTsRR https://t.co/8B69gMWTsR [(link)](https://x.com/solanalabs/status/2133637624112017644)
 - **@solanalabs** — 1,850+ apps in the Solana dApp Store. Where do you start? Next time you're seeking, take a look at Apps for You in Seed Vault Wallet. You might find your next favorite app there. Here's what happened on Seeker this month 👇 Headline News 📰 … [(link)](https://x.com/solanalabs/status/2133246920563007584)
 - **@solanalabs** — Introducing @leapxyz, a Solana Labs Company. Built by the team behind Dialect and integrated with the best of the Solana ecosystem. Available now in early access 👇 [(link)](https://x.com/solanalabs/status/2118389929894084864)

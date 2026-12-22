@@ -1,11 +1,11 @@
 {
-  "captured_at": "2026-12-22 03:41:39",
+  "captured_at": "2026-12-22 10:46:02",
   "generator": "solvitals/1.0.0",
   "chain": {
     "slot_timing": {
-      "measured_slot_time_secs": 0.2162,
+      "measured_slot_time_secs": 0.2152,
       "target_slot_time_secs": 0.4,
-      "deviation_from_target_pct": -45.95,
+      "deviation_from_target_pct": -46.2,
       "slots_spanned": 5000,
       "method": "getBlockTime"
     },
@@ -13,23 +13,23 @@
       "status": "ok"
     },
     "performance": {
-      "tps_total": 1334.73,
-      "tps_non_vote": 1334.73,
+      "tps_total": 1329.75,
+      "tps_non_vote": 1329.75,
       "vote_share_pct": 0.0,
-      "avg_slot_time_secs": 0.2146,
-      "latest_sample_slot": 484453820,
+      "avg_slot_time_secs": 0.2141,
+      "latest_sample_slot": 484571421,
       "samples_used": 5,
-      "block_height": 462455273,
-      "current_slot": 484453907
+      "block_height": 462572950,
+      "current_slot": 484571600
     },
     "epoch": {
       "epoch": 1121,
-      "slot_index": 181907,
+      "slot_index": 299601,
       "slots_in_epoch": 432000,
-      "progress_pct": 42.11,
-      "eta_hours": 15.0,
-      "eta_basis_slot_secs": 0.2162,
-      "transaction_count": 572259945572
+      "progress_pct": 69.35,
+      "eta_hours": 7.9,
+      "eta_basis_slot_secs": 0.2152,
+      "transaction_count": 572295315262
     },
     "validators": {
       "active_count": 641,
@@ -40,7 +40,7 @@
       "total_active_stake_sol": 413479939.09,
       "nakamoto_coefficient": 18,
       "median_commission": 5,
-      "zero_commission_count": 206,
+      "zero_commission_count": 205,
       "top_validators": [
         {
           "vote_account": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
@@ -105,9 +105,9 @@
       ]
     },
     "supply": {
-      "total_sol": 639676924.75,
-      "circulating_sol": 595968082.8,
-      "non_circulating_sol": 43708841.95,
+      "total_sol": 639676826.77,
+      "circulating_sol": 595967984.75,
+      "non_circulating_sol": 43708842.01,
       "circulating_pct": 93.17
     },
     "transaction_fees": {
@@ -126,9 +126,9 @@
       "label": "SPL Token program",
       "balance_sol": 0.2712,
       "recent_signature_count": 10,
-      "latest_signature": "44zdJ468Ea6siWygyRPHo6Dyw2YXeD9tZyEsPj6vwCsjQHYkRSR4gZvJrpSZNjZas9RJLmFAE72hSqS5Q2dQKQFf",
-      "latest_block_time": 1797910906,
-      "errors_in_recent": 1
+      "latest_signature": "2PtUEcGGzMVU6aQTh8bWRjfSQi2SvyQaDmWrR5bKc91ScUo1Ena54dsi7ZHMM6CzuiUzMtyiwuoq9df99amX1E3X",
+      "latest_block_time": 1797936370,
+      "errors_in_recent": 2
     },
     "activity": {
       "error": "no blocks could be sampled"
@@ -136,16 +136,16 @@
   },
   "market": {
     "price": {
-      "usd": 58.03,
-      "change_24h_pct": -1.74,
-      "market_cap_usd": 34584769038.753075,
-      "volume_24h_usd": 1854288391.8879247,
+      "usd": 57.75,
+      "change_24h_pct": -0.23,
+      "market_cap_usd": 34416538010.11811,
+      "volume_24h_usd": 1900872226.0321913,
       "source": "coingecko"
     },
     "tvl": {
-      "tvl_usd": 3976427147.57,
+      "tvl_usd": 3968075287.18,
       "rank_by_tvl": 2,
-      "share_of_all_chains_pct": 6.78,
+      "share_of_all_chains_pct": 6.79,
       "source": "defillama"
     },
     "dex_volume": {
@@ -155,12 +155,12 @@
       "protocol_count": 160,
       "top_dexes": [
         {
-          "name": "Raydium AMM",
-          "volume_24h_usd": 134592597
+          "name": "Orca DEX",
+          "volume_24h_usd": 138703741
         },
         {
-          "name": "Orca DEX",
-          "volume_24h_usd": 133208769
+          "name": "Raydium AMM",
+          "volume_24h_usd": 127534691
         },
         {
           "name": "PumpSwap",
@@ -171,43 +171,43 @@
           "volume_24h_usd": 102770327
         },
         {
-          "name": "Meteora DLMM",
-          "volume_24h_usd": 73638871
+          "name": "Manifest Trade",
+          "volume_24h_usd": 77296082
         }
       ],
       "source": "defillama"
     },
     "stablecoins": {
-      "total_usd": 12487649332.61,
+      "total_usd": 12496068337.34,
       "by_peg": {
-        "peggedUSD": 12382760002.56,
-        "peggedEUR": 97911756.75,
-        "peggedJPY": 42.13,
-        "peggedCHF": 1138406.03,
-        "peggedAUD": 258604.24,
-        "peggedGBP": 462379.72,
+        "peggedUSD": 12391020448.32,
+        "peggedEUR": 98070070.41,
+        "peggedJPY": 42.34,
+        "peggedCHF": 1139621.57,
+        "peggedAUD": 259615.66,
+        "peggedGBP": 462663.51,
         "peggedTRY": 156696.2,
-        "peggedCAD": 72419.85,
+        "peggedCAD": 72466.47,
         "peggedKRW": 0.7,
         "peggedCOP": 4384.47,
-        "peggedMXN": 494086.42,
-        "peggedREAL": 122390.2,
-        "peggedZAR": 4019268.25,
-        "peggedNGN": 79274.54,
-        "peggedMYR": 169620.54
+        "peggedMXN": 493770.05,
+        "peggedREAL": 122695.46,
+        "peggedZAR": 4017410.05,
+        "peggedNGN": 79263.74,
+        "peggedMYR": 169188.4
       },
       "source": "defillama"
     },
     "fees": {
-      "rev_24h_usd": 388745,
+      "rev_24h_usd": 385080,
       "network_fees_24h_usd": 297576,
-      "mev_tips_24h_usd": 91169,
-      "mev_share_of_rev_pct": 23.45,
-      "rev_annualised_usd": 141891925,
+      "mev_tips_24h_usd": 87504,
+      "mev_share_of_rev_pct": 22.72,
+      "rev_annualised_usd": 140554200,
       "mev_breakdown": [
         {
           "name": "Jito MEV Tips",
-          "tips_24h_usd": 82520
+          "tips_24h_usd": 78855
         },
         {
           "name": "Harmonic",
@@ -218,11 +218,11 @@
           "tips_24h_usd": 1650
         }
       ],
-      "app_fees_24h_usd": 5499387.229999998,
-      "app_fees_7d_usd": 39599122.780000016,
-      "app_fees_30d_usd": 194766242.28999996,
-      "app_fees_change_24h_pct": 5.39,
-      "protocol_count": 427,
+      "app_fees_24h_usd": 5511845.379999998,
+      "app_fees_7d_usd": 39686436.930000015,
+      "app_fees_30d_usd": 194853556.43999997,
+      "app_fees_change_24h_pct": 5.63,
+      "protocol_count": 428,
       "top_fee_earning_apps": [
         {
           "name": "PumpSwap",
@@ -237,19 +237,19 @@
           "fees_24h_usd": 297576
         },
         {
-          "name": "Collector Crypt",
-          "fees_24h_usd": 268581
-        },
-        {
           "name": "Meteora DLMM",
           "fees_24h_usd": 220592
+        },
+        {
+          "name": "Collector Crypt",
+          "fees_24h_usd": 204352
         }
       ],
       "note": "REV = network fees (DeFiLlama 'Chain' category) + out-of-protocol MEV tips ('MEV' category). app_fees is the separate, much larger figure for fees earned by applications on Solana.",
       "source": "defillama"
     },
     "tokenized_assets": {
-      "total_rwa_usd": 284776600.19,
+      "total_rwa_usd": 285612113.33,
       "protocol_count": 10,
       "equities_usd": 0,
       "equities_share_pct": 0.0,
@@ -257,71 +257,71 @@
       "top_protocols": [
         {
           "name": "Huma",
-          "tvl_usd": 248109835.69,
-          "change_24h_pct": -0.286,
+          "tvl_usd": 248938802.41,
+          "change_24h_pct": -0.065,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "Ethena USDtb",
-          "tvl_usd": 30263156.52,
-          "change_24h_pct": -0.106,
+          "tvl_usd": 30258631.92,
+          "change_24h_pct": -0.221,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "Exceed Finance exUSDC",
-          "tvl_usd": 2455214.67,
-          "change_24h_pct": 0.033,
+          "tvl_usd": 2455546.96,
+          "change_24h_pct": 0.028,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "Mansory",
-          "tvl_usd": 2201966.3,
-          "change_24h_pct": -2.658,
+          "tvl_usd": 2212743.93,
+          "change_24h_pct": -0.292,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "Byzanlink RWA Markets",
-          "tvl_usd": 964740.63,
-          "change_24h_pct": 0.002,
+          "tvl_usd": 964711.66,
+          "change_24h_pct": 0.001,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "Solayer USD",
-          "tvl_usd": 624719.39,
-          "change_24h_pct": -0.287,
+          "tvl_usd": 624688.22,
+          "change_24h_pct": -0.007,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "International Stable Currency",
-          "tvl_usd": 73371.13,
-          "change_24h_pct": -0.636,
+          "tvl_usd": 73383.51,
+          "change_24h_pct": -0.572,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "Credible Finance",
-          "tvl_usd": 72330.93,
-          "change_24h_pct": -25.686,
+          "tvl_usd": 72340.2,
+          "change_24h_pct": -25.678,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "TruCore",
-          "tvl_usd": 11263.93,
-          "change_24h_pct": 0.029,
+          "tvl_usd": 11263.52,
+          "change_24h_pct": 0.023,
           "category": "RWA",
           "is_equity": false
         },
         {
           "name": "Credix",
           "tvl_usd": 1.0,
-          "change_24h_pct": -0.004,
+          "change_24h_pct": -0.008,
           "category": "RWA",
           "is_equity": false
         }

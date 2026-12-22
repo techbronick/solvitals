@@ -1,5 +1,5 @@
 {
-  "captured_at": "2026-12-21 22:59:12",
+  "captured_at": "2026-12-22 03:41:39",
   "generator": "solvitals/1.0.0",
   "chain": {
     "slot_timing": {
@@ -13,23 +13,23 @@
       "status": "ok"
     },
     "performance": {
-      "tps_total": 2207.64,
-      "tps_non_vote": 2207.64,
+      "tps_total": 1334.73,
+      "tps_non_vote": 1334.73,
       "vote_share_pct": 0.0,
-      "avg_slot_time_secs": 0.2174,
-      "latest_sample_slot": 484375615,
+      "avg_slot_time_secs": 0.2146,
+      "latest_sample_slot": 484453820,
       "samples_used": 5,
-      "block_height": 462377101,
-      "current_slot": 484375654
+      "block_height": 462455273,
+      "current_slot": 484453907
     },
     "epoch": {
       "epoch": 1121,
-      "slot_index": 103654,
+      "slot_index": 181907,
       "slots_in_epoch": 432000,
-      "progress_pct": 23.99,
-      "eta_hours": 19.7,
+      "progress_pct": 42.11,
+      "eta_hours": 15.0,
       "eta_basis_slot_secs": 0.2162,
-      "transaction_count": 572228839664
+      "transaction_count": 572259945572
     },
     "validators": {
       "active_count": 641,
@@ -105,9 +105,9 @@
       ]
     },
     "supply": {
-      "total_sol": 639677007.77,
-      "circulating_sol": 595968166.03,
-      "non_circulating_sol": 43708841.74,
+      "total_sol": 639676924.75,
+      "circulating_sol": 595968082.8,
+      "non_circulating_sol": 43708841.95,
       "circulating_pct": 93.17
     },
     "transaction_fees": {
@@ -126,9 +126,9 @@
       "label": "SPL Token program",
       "balance_sol": 0.2712,
       "recent_signature_count": 10,
-      "latest_signature": "4vvDd5fp1VFC15eKjCSDPUb1tNmAc4ezrpaTZR7fWMwV7L6svF1WsR58s6BoRBq7NNpxqbt1AjsQyctW6DqCxuJM",
-      "latest_block_time": 1797893961,
-      "errors_in_recent": 3
+      "latest_signature": "44zdJ468Ea6siWygyRPHo6Dyw2YXeD9tZyEsPj6vwCsjQHYkRSR4gZvJrpSZNjZas9RJLmFAE72hSqS5Q2dQKQFf",
+      "latest_block_time": 1797910906,
+      "errors_in_recent": 1
     },
     "activity": {
       "error": "no blocks could be sampled"
@@ -137,34 +137,34 @@
   "market": {
     "price": {
       "usd": 58.03,
-      "change_24h_pct": -1.05,
-      "market_cap_usd": 34574922880.92759,
-      "volume_24h_usd": 1896455206.6469648,
+      "change_24h_pct": -1.74,
+      "market_cap_usd": 34584769038.753075,
+      "volume_24h_usd": 1854288391.8879247,
       "source": "coingecko"
     },
     "tvl": {
-      "tvl_usd": 3977516844.91,
+      "tvl_usd": 3976427147.57,
       "rank_by_tvl": 2,
-      "share_of_all_chains_pct": 6.82,
+      "share_of_all_chains_pct": 6.78,
       "source": "defillama"
     },
     "dex_volume": {
-      "volume_24h_usd": 860482504.53,
-      "volume_7d_usd": 7016211382.110001,
-      "change_24h_pct": 0.62,
+      "volume_24h_usd": 919171642.96,
+      "volume_7d_usd": 6556175162.959999,
+      "change_24h_pct": 6.82,
       "protocol_count": 160,
       "top_dexes": [
         {
           "name": "Raydium AMM",
-          "volume_24h_usd": 144014893
+          "volume_24h_usd": 134592597
         },
         {
           "name": "Orca DEX",
-          "volume_24h_usd": 137442096
+          "volume_24h_usd": 133208769
         },
         {
           "name": "PumpSwap",
-          "volume_24h_usd": 130258472
+          "volume_24h_usd": 109618752
         },
         {
           "name": "BisonFi",
@@ -178,67 +178,67 @@
       "source": "defillama"
     },
     "stablecoins": {
-      "total_usd": 12468083543.67,
+      "total_usd": 12487649332.61,
       "by_peg": {
-        "peggedUSD": 12363711817.42,
-        "peggedEUR": 97360872.29,
-        "peggedJPY": 41.98,
-        "peggedCHF": 1139631.05,
-        "peggedAUD": 261403.17,
-        "peggedGBP": 462948.35,
-        "peggedTRY": 156881.69,
-        "peggedCAD": 72409.83,
+        "peggedUSD": 12382760002.56,
+        "peggedEUR": 97911756.75,
+        "peggedJPY": 42.13,
+        "peggedCHF": 1138406.03,
+        "peggedAUD": 258604.24,
+        "peggedGBP": 462379.72,
+        "peggedTRY": 156696.2,
+        "peggedCAD": 72419.85,
         "peggedKRW": 0.7,
-        "peggedCOP": 4336.61,
-        "peggedMXN": 494097.23,
-        "peggedREAL": 146647.66,
-        "peggedZAR": 4022519.02,
-        "peggedNGN": 80221.49,
-        "peggedMYR": 169715.2
+        "peggedCOP": 4384.47,
+        "peggedMXN": 494086.42,
+        "peggedREAL": 122390.2,
+        "peggedZAR": 4019268.25,
+        "peggedNGN": 79274.54,
+        "peggedMYR": 169620.54
       },
       "source": "defillama"
     },
     "fees": {
-      "rev_24h_usd": 337843,
-      "network_fees_24h_usd": 243619,
-      "mev_tips_24h_usd": 94224,
-      "mev_share_of_rev_pct": 27.89,
-      "rev_annualised_usd": 123312695,
+      "rev_24h_usd": 388745,
+      "network_fees_24h_usd": 297576,
+      "mev_tips_24h_usd": 91169,
+      "mev_share_of_rev_pct": 23.45,
+      "rev_annualised_usd": 141891925,
       "mev_breakdown": [
         {
           "name": "Jito MEV Tips",
-          "tips_24h_usd": 87926
+          "tips_24h_usd": 82520
         },
         {
           "name": "Harmonic",
-          "tips_24h_usd": 5188
+          "tips_24h_usd": 6999
         },
         {
           "name": "bloXroute",
-          "tips_24h_usd": 1110
+          "tips_24h_usd": 1650
         }
       ],
-      "app_fees_24h_usd": 5228016.129999998,
-      "app_fees_7d_usd": 41007685.18000002,
-      "app_fees_30d_usd": 197728379.00999996,
-      "app_fees_change_24h_pct": 4.49,
+      "app_fees_24h_usd": 5499387.229999998,
+      "app_fees_7d_usd": 39599122.780000016,
+      "app_fees_30d_usd": 194766242.28999996,
+      "app_fees_change_24h_pct": 5.39,
       "protocol_count": 427,
       "top_fee_earning_apps": [
         {
           "name": "PumpSwap",
-          "fees_24h_usd": 1078779
+          "fees_24h_usd": 1136619
         },
         {
           "name": "pump.fun",
-          "fees_24h_usd": 904020
+          "fees_24h_usd": 957104
         },
         {
           "name": "Solana",
-          "fees_24h_usd": 243619
+          "fees_24h_usd": 297576
         },
         {
           "name": "Collector Crypt",
-          "fees_24h_usd": 233129
+          "fees_24h_usd": 268581
         },
         {
           "name": "Meteora DLMM",
@@ -2304,27 +2304,27 @@
     "posts": [
       {
         "handle": "solana",
-        "text": "https://t.co/rYTFPaMBQ6",
-        "created_at": "Mon Dec 21 06:17:36 +0000 2026",
-        "url": "https://x.com/solana/status/2134896046207852580"
+        "text": ".@formation_so introduces Formation JX (fJX) fJX offers more opportunities to use JX, a Japanese high-dividend equity fund strategy managed by @SBI_AM, across Solana DeFi",
+        "created_at": "Tue Dec 22 02:32:35 +0000 2026",
+        "url": "https://x.com/solana/status/2135201806170914902"
       },
       {
         "handle": "solana",
-        "text": "Tad Smith, CEO of @CandyDigital, on why they build on Solana: https://t.co/HHDOjsJqd3",
-        "created_at": "Mon Dec 21 01:55:10 +0000 2026",
-        "url": "https://x.com/solana/status/2134830004530016590"
+        "text": "1/ JX is coming to @solana DeFi as fJX (Formation JX). fJX is designed to be backed 1:1 by JX, the tokenized SBI Japan High Dividend Equity Strategy Token issued by @DigiFTTech and managed by @SBI_AM SBI Global Asset Management. Eligible u\u2026",
+        "created_at": "Tue Dec 22 02:01:36 +0000 2026",
+        "url": "https://x.com/solana/status/2135194010264424451"
       },
       {
         "handle": "solana",
-        "text": "Just built a front end for this trending match-cut editing Drop your name, project, or ticker and download in MP4 Go: https://t.co/8RryXnhHaB https://t.co/1KSA7oqEMO",
-        "created_at": "Sun Dec 20 21:15:53 +0000 2026",
-        "url": "https://x.com/solana/status/2134759720686952794"
+        "text": "Introducing Tranches V2, a new approach to structuring risk and yield. Most DeFi tranching stops at two layers. At Reflect, we go beyond that by stacking up to five floors, each with its own risk and yield profile. Uncorrelated cover is ne\u2026",
+        "created_at": "Mon Dec 21 20:00:34 +0000 2026",
+        "url": "https://x.com/solana/status/2135103153163145513"
       },
       {
         "handle": "solana",
-        "text": "Private companies raising onchain, US small business credit, and World Series of Poker payouts all came to Solana in the same seven days, while tokenized stock holders passed 2.35M. Here\u2019s what happened this week: \ud83d\udcf0 Headline News - Solana \u2026",
-        "created_at": "Sun Dec 20 14:00:03 +0000 2026",
-        "url": "https://x.com/solana/status/2134650036814488064"
+        "text": "10 days left for $50 Breakpoint San Francisco tickets. Code BP27-VIBHU ends December 31. https://t.co/PsPrYHZGDJ",
+        "created_at": "Mon Dec 21 13:00:01 +0000 2026",
+        "url": "https://x.com/solana/status/2134997316830736449"
       },
       {
         "handle": "solanalabs",
@@ -2368,13 +2368,6 @@
       "message": "delinquent_pct is 6.83 (elevated above 5.0)",
       "value": 6.83,
       "expected": "< 5.0"
-    },
-    {
-      "metric": "rwa_total_usd",
-      "severity": "warning",
-      "message": "rwa_total_usd is 2.0 sigma below its 288-point mean",
-      "value": 284776600.19,
-      "expected": 530054963.1894
     }
   ]
 }

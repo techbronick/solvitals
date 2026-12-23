@@ -1,6 +1,6 @@
 # Solana Ecosystem Report
 
-Generated 2026-12-23 16:46:03 UTC by SolVitals.
+Generated 2026-12-23 21:40:53 UTC by SolVitals.
 
 ## Alerts
 
@@ -10,20 +10,20 @@ Generated 2026-12-23 16:46:03 UTC by SolVitals.
 
 | Metric | Value |
 | --- | --- |
-| Non-vote TPS | 1,914.66 |
-| Total TPS (incl. votes) | 1,914.66 |
+| Non-vote TPS | 1,922.04 |
+| Total TPS (incl. votes) | 1,922.04 |
 | Vote share of transactions | 0.00% |
-| Average slot time | 0.2140 s |
-| Current slot | 485,070,240 |
-| Block height | 463,071,481 |
+| Average slot time | 0.2174 s |
+| Current slot | 485,151,992 |
+| Block height | 463,153,216 |
 
 _Non-vote TPS is the figure that reflects user activity; consensus votes are transactions on Solana and inflate the raw count._
 
 ## Epoch
 
-Epoch **1122** — 84.78% complete (`#################...`), ~3.9 hours remaining.
+Epoch **1123** — 3.7% complete (`#...................`), ~25.1 hours remaining.
 
-Slot 366,240 of 432,000. Lifetime transaction count: 572,489,035,084.
+Slot 15,992 of 432,000. Lifetime transaction count: 572,528,062,756.
 
 ## Transaction costs and slot timing
 
@@ -34,8 +34,8 @@ Slot 366,240 of 432,000. Lifetime transaction count: 572,489,035,084.
 | 95th percentile | 0 |
 | Slots needing no priority fee | 100.0% |
 | Median total fee (200k CU, 1 sig) | 5e-06 SOL |
-| Measured slot time (`getBlockTime`) | 0.215 s |
-| Deviation from 0.4s target | -46.25% |
+| Measured slot time (`getBlockTime`) | 0.2172 s |
+| Deviation from 0.4s target | -45.7% |
 
 _Priority fees are per compute unit in micro-lamports. Median total assumes a 200k CU transaction with one signature._
 
@@ -49,8 +49,8 @@ _Priority fees are per compute unit in micro-lamports. Median total assumes a 20
 | --- | --- |
 | Active validators | 641 |
 | Delinquent validators | 49 (7.10%) |
-| Stake held by delinquents | 113,597 SOL (0.027%) |
-| Total active stake | 416,168,213 SOL |
+| Stake held by delinquents | 146,305 SOL (0.035%) |
+| Total active stake | 416,055,849 SOL |
 | Nakamoto coefficient | 18 |
 | Median commission | 5% |
 | Zero-commission validators | 203 |
@@ -61,42 +61,42 @@ _The Nakamoto coefficient is the number of validators that would need to collude
 
 | # | Vote account | Stake (SOL) | Share | Commission |
 | --- | --- | --- | --- | --- |
-| 1 | `CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1` | 16,724,183 | 4.019% | 7% |
-| 2 | `he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk` | 16,297,727 | 3.916% | 0% |
-| 3 | `3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g` | 11,071,957 | 2.66% | 0% |
-| 4 | `51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm` | 10,439,983 | 2.509% | 10% |
-| 5 | `8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD` | 9,876,489 | 2.373% | 0% |
-| 6 | `26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx` | 9,256,642 | 2.224% | 7% |
-| 7 | `CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb` | 8,918,133 | 2.143% | 5% |
-| 8 | `9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF` | 8,112,296 | 1.949% | 7% |
-| 9 | `DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a` | 6,942,384 | 1.668% | 0% |
-| 10 | `DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m` | 6,544,999 | 1.573% | 5% |
+| 1 | `CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1` | 16,735,594 | 4.022% | 7% |
+| 2 | `he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk` | 16,308,047 | 3.92% | 0% |
+| 3 | `3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g` | 11,091,278 | 2.666% | 0% |
+| 4 | `51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm` | 10,473,619 | 2.517% | 10% |
+| 5 | `8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD` | 9,878,026 | 2.374% | 0% |
+| 6 | `26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx` | 9,256,039 | 2.225% | 7% |
+| 7 | `CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb` | 8,923,483 | 2.145% | 5% |
+| 8 | `9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF` | 8,127,460 | 1.953% | 7% |
+| 9 | `DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a` | 6,950,412 | 1.671% | 0% |
+| 10 | `DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m` | 6,576,669 | 1.581% | 5% |
 
 ## Economics
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $58.65 (up 1.97%) |
-| Market cap | $34.97B |
-| DeFi TVL | $4.02B |
-| TVL rank across chains | 2 |
+| SOL price | $58.70 (down 3.01%) |
+| Market cap | $35.03B |
+| DeFi TVL | $4.05B |
+| TVL rank across chains | 3 |
 | DEX volume (24h) | $1.45B (up 51.47%) |
-| Stablecoin supply | $12.43B |
+| Stablecoin supply | $12.44B |
 
 ### Real Economic Value (REV)
 
 | Component | 24h |
 | --- | --- |
-| **REV (total)** | **$451.29K** |
+| **REV (total)** | **$447.27K** |
 | Network fees | $345.06K |
-| MEV tips (out-of-protocol) | $106.23K (23.54% of REV) |
-| Annualised REV run-rate | $164.72M |
+| MEV tips (out-of-protocol) | $102.21K (22.85% of REV) |
+| Annualised REV run-rate | $163.25M |
 
 _REV is what the **network** captures. It is a different and much smaller figure than fees earned by applications built on Solana, which follow separately -- conflating the two overstates REV by more than 10x._
 
 | MEV source | Tips (24h) |
 | --- | --- |
-| Jito MEV Tips | $97.08K |
+| Jito MEV Tips | $93.06K |
 | Harmonic | $7.53K |
 | bloXroute | $1.62K |
 
@@ -115,8 +115,8 @@ Fees earned by the 429 applications built on Solana -- DEXes, launchpads, wallet
 | PumpSwap | $1.28M |
 | pump.fun | $1.00M |
 | Solana | $345.06K |
+| Collector Crypt | $341.08K |
 | Jupiter Perpetual Exchange | $339.27K |
-| Meteora DLMM | $322.95K |
 
 ## Tokenized assets
 
@@ -145,15 +145,15 @@ Fees earned by the 429 applications built on Solana -- DEXes, launchpads, wallet
 
 | DEX | Volume (24h) |
 | --- | --- |
-| Orca DEX | $229.02M |
-| Deriverse | $156.01M |
+| Orca DEX | $226.06M |
+| Deriverse | $151.87M |
 | PumpSwap | $148.71M |
 | BisonFi | $143.11M |
-| Raydium AMM | $126.43M |
+| Raydium AMM | $134.61M |
 
 ## Supply
 
-Circulating 596,472,584 SOL of 639,737,036 total (93.24%).
+Circulating 596,527,932 SOL of 639,797,667 total (93.24%).
 
 ## Ecosystem growth (solana.com/data)
 
@@ -199,7 +199,7 @@ _Announcements only; replies and retweets filtered. The endpoint rate-limits int
 
 | Metric | Value |
 | --- | --- |
-| Improvement proposals tracked | 154 |
+| Improvement proposals tracked | 155 |
 | With an assigned feature gate | 35 |
 | Gates live on mainnet | 23 |
 | Gates awaiting mainnet | 12 |
@@ -211,7 +211,7 @@ _Announcements only; replies and retweets filtered. The endpoint rate-limits int
 | Activated | 79 |
 | Review | 36 |
 | Idea | 14 |
-| Draft | 12 |
+| Draft | 13 |
 | Withdrawn | 6 |
 | Accepted | 3 |
 | Living | 2 |

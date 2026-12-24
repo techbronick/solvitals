@@ -1,6 +1,6 @@
 # Solana Ecosystem Report
 
-Generated 2026-12-23 21:40:53 UTC by SolVitals.
+Generated 2026-12-24 01:53:24 UTC by SolVitals.
 
 ## Alerts
 
@@ -10,20 +10,20 @@ Generated 2026-12-23 21:40:53 UTC by SolVitals.
 
 | Metric | Value |
 | --- | --- |
-| Non-vote TPS | 1,922.04 |
-| Total TPS (incl. votes) | 1,922.04 |
+| Non-vote TPS | 1,682.14 |
+| Total TPS (incl. votes) | 1,682.14 |
 | Vote share of transactions | 0.00% |
-| Average slot time | 0.2174 s |
-| Current slot | 485,151,992 |
-| Block height | 463,153,216 |
+| Average slot time | 0.2183 s |
+| Current slot | 485,222,072 |
+| Block height | 463,223,293 |
 
 _Non-vote TPS is the figure that reflects user activity; consensus votes are transactions on Solana and inflate the raw count._
 
 ## Epoch
 
-Epoch **1123** — 3.7% complete (`#...................`), ~25.1 hours remaining.
+Epoch **1123** — 19.92% complete (`####................`), ~20.9 hours remaining.
 
-Slot 15,992 of 432,000. Lifetime transaction count: 572,528,062,756.
+Slot 86,072 of 432,000. Lifetime transaction count: 572,557,313,220.
 
 ## Transaction costs and slot timing
 
@@ -34,14 +34,14 @@ Slot 15,992 of 432,000. Lifetime transaction count: 572,528,062,756.
 | 95th percentile | 0 |
 | Slots needing no priority fee | 100.0% |
 | Median total fee (200k CU, 1 sig) | 5e-06 SOL |
-| Measured slot time (`getBlockTime`) | 0.2172 s |
-| Deviation from 0.4s target | -45.7% |
+| Measured slot time (`getBlockTime`) | 0.217 s |
+| Deviation from 0.4s target | -45.75% |
 
 _Priority fees are per compute unit in micro-lamports. Median total assumes a 200k CU transaction with one signature._
 
 ### Watched account
 
-`TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA` (SPL Token program) — balance 0.3264 SOL, 10 recent signatures, 5 with errors.
+`TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA` (SPL Token program) — balance 0.3264 SOL, 10 recent signatures, 2 with errors.
 
 ## Validators
 
@@ -76,27 +76,27 @@ _The Nakamoto coefficient is the number of validators that would need to collude
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $58.70 (down 3.01%) |
-| Market cap | $35.03B |
-| DeFi TVL | $4.05B |
+| SOL price | $59.04 (up 0.37%) |
+| Market cap | $35.22B |
+| DeFi TVL | $4.04B |
 | TVL rank across chains | 3 |
-| DEX volume (24h) | $1.45B (up 51.47%) |
-| Stablecoin supply | $12.44B |
+| DEX volume (24h) | $1.38B (down 4.42%) |
+| Stablecoin supply | $12.42B |
 
 ### Real Economic Value (REV)
 
 | Component | 24h |
 | --- | --- |
-| **REV (total)** | **$447.27K** |
+| **REV (total)** | **$433.51K** |
 | Network fees | $345.06K |
-| MEV tips (out-of-protocol) | $102.21K (22.85% of REV) |
-| Annualised REV run-rate | $163.25M |
+| MEV tips (out-of-protocol) | $88.45K (20.4% of REV) |
+| Annualised REV run-rate | $158.23M |
 
 _REV is what the **network** captures. It is a different and much smaller figure than fees earned by applications built on Solana, which follow separately -- conflating the two overstates REV by more than 10x._
 
 | MEV source | Tips (24h) |
 | --- | --- |
-| Jito MEV Tips | $93.06K |
+| Jito MEV Tips | $79.30K |
 | Harmonic | $7.53K |
 | bloXroute | $1.62K |
 
@@ -106,23 +106,23 @@ Fees earned by the 429 applications built on Solana -- DEXes, launchpads, wallet
 
 | Window | Application fees |
 | --- | --- |
-| 24 hours | $6.39M (up 10.61%) |
-| 7 days | $41.36M |
-| 30 days | $196.55M |
+| 24 hours | $6.47M (up 1.54%) |
+| 7 days | $36.62M |
+| 30 days | $189.36M |
 
 | Top fee-earning app | Fees (24h) |
 | --- | --- |
 | PumpSwap | $1.28M |
 | pump.fun | $1.00M |
 | Solana | $345.06K |
-| Collector Crypt | $341.08K |
 | Jupiter Perpetual Exchange | $339.27K |
+| Meteora DLMM | $322.95K |
 
 ## Tokenized assets
 
 | Metric | Value |
 | --- | --- |
-| Total tokenized RWA | $314.20M |
+| Total tokenized RWA | $313.92M |
 | Tokenized equities | $0 (0.0% of RWA) |
 | RWA protocols on Solana | 10 |
 
@@ -130,13 +130,13 @@ Fees earned by the 429 applications built on Solana -- DEXes, launchpads, wallet
 
 | Protocol | Value | Category |
 | --- | --- | --- |
-| Huma | $277.52M | RWA |
+| Huma | $277.22M | RWA |
 | Ethena USDtb | $30.25M | RWA |
 | Exceed Finance exUSDC | $2.46M | RWA |
-| Mansory | $2.23M | RWA |
-| Byzanlink RWA Markets | $964.74K | RWA |
-| Solayer USD | $624.06K | RWA |
-| International Stable Currency | $73.85K | RWA |
+| Mansory | $2.24M | RWA |
+| Byzanlink RWA Markets | $964.72K | RWA |
+| Solayer USD | $624.04K | RWA |
+| International Stable Currency | $73.81K | RWA |
 | Credible Finance | $72.34K | RWA |
 | TruCore | $11.27K | RWA |
 | Credix | $1 | RWA |
@@ -145,15 +145,15 @@ Fees earned by the 429 applications built on Solana -- DEXes, launchpads, wallet
 
 | DEX | Volume (24h) |
 | --- | --- |
-| Orca DEX | $226.06M |
-| Deriverse | $151.87M |
+| Orca DEX | $174.00M |
 | PumpSwap | $148.71M |
 | BisonFi | $143.11M |
-| Raydium AMM | $134.61M |
+| Deriverse | $142.96M |
+| Raydium AMM | $136.77M |
 
 ## Supply
 
-Circulating 596,527,932 SOL of 639,797,667 total (93.24%).
+Circulating 596,527,696 SOL of 639,797,587 total (93.24%).
 
 ## Ecosystem growth (solana.com/data)
 

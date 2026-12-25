@@ -1,11 +1,11 @@
 {
-  "captured_at": "2026-12-25 14:43:32",
+  "captured_at": "2026-12-25 20:09:03",
   "generator": "solvitals/1.0.0",
   "chain": {
     "slot_timing": {
-      "measured_slot_time_secs": 0.2168,
+      "measured_slot_time_secs": 0.2164,
       "target_slot_time_secs": 0.4,
-      "deviation_from_target_pct": -45.8,
+      "deviation_from_target_pct": -45.9,
       "slots_spanned": 5000,
       "method": "getBlockTime"
     },
@@ -13,31 +13,31 @@
       "status": "ok"
     },
     "performance": {
-      "tps_total": 1525.69,
-      "tps_non_vote": 1525.68,
+      "tps_total": 1944.48,
+      "tps_non_vote": 1944.48,
       "vote_share_pct": 0.0,
-      "avg_slot_time_secs": 0.2166,
-      "latest_sample_slot": 485834586,
+      "avg_slot_time_secs": 0.2151,
+      "latest_sample_slot": 485925051,
       "samples_used": 5,
-      "block_height": 463835004,
-      "current_slot": 485834728
+      "block_height": 463925240,
+      "current_slot": 485925052
     },
     "epoch": {
       "epoch": 1124,
-      "slot_index": 266729,
+      "slot_index": 357053,
       "slots_in_epoch": 432000,
-      "progress_pct": 61.74,
-      "eta_hours": 10.0,
-      "eta_basis_slot_secs": 0.2168,
-      "transaction_count": 572767887458
+      "progress_pct": 82.65,
+      "eta_hours": 4.5,
+      "eta_basis_slot_secs": 0.2164,
+      "transaction_count": 572803145012
     },
     "validators": {
-      "active_count": 641,
-      "delinquent_count": 49,
-      "delinquent_pct": 7.1,
-      "delinquent_stake_sol": 314414.37,
+      "active_count": 637,
+      "delinquent_count": 53,
+      "delinquent_pct": 7.68,
+      "delinquent_stake_sol": 314471.77,
       "delinquent_stake_pct": 0.075,
-      "total_active_stake_sol": 416292501.4,
+      "total_active_stake_sol": 416292444.0,
       "nakamoto_coefficient": 18,
       "median_commission": 5,
       "zero_commission_count": 203,
@@ -105,9 +105,9 @@
       ]
     },
     "supply": {
-      "total_sol": 639857580.63,
-      "circulating_sol": 596582257.11,
-      "non_circulating_sol": 43275323.52,
+      "total_sol": 639857485.34,
+      "circulating_sol": 596582161.7,
+      "non_circulating_sol": 43275323.64,
       "circulating_pct": 93.24
     },
     "transaction_fees": {
@@ -126,9 +126,9 @@
       "label": "SPL Token program",
       "balance_sol": 0.3264,
       "recent_signature_count": 10,
-      "latest_signature": "2K1JGbhTiHVUxiJKduC1UKLqxmGovuypsrRuZ6T2kG7C69afsnPZbueWHPc7iSC4Nr4td9yApVMbH3CsUQe22w4i",
-      "latest_block_time": 1798209819,
-      "errors_in_recent": 1
+      "latest_signature": "5FWKjwBQ8diUoamXc4rH9cV8e77jFZwAWE5Q3ZN5iALEtBUaJ2sdurYGdYhkjdeDpTgQDMBQsGtTi6uBMMh1HiDA",
+      "latest_block_time": 1798229351,
+      "errors_in_recent": 4
     },
     "activity": {
       "error": "no blocks could be sampled"
@@ -136,16 +136,16 @@
   },
   "market": {
     "price": {
-      "usd": 61.26,
-      "change_24h_pct": 1.4,
-      "market_cap_usd": 36555604753.98734,
-      "volume_24h_usd": 2984550062.811652,
+      "usd": 60.98,
+      "change_24h_pct": 1.97,
+      "market_cap_usd": 36376505711.86377,
+      "volume_24h_usd": 2140551242.1092453,
       "source": "coingecko"
     },
     "tvl": {
-      "tvl_usd": 4144191350.74,
+      "tvl_usd": 4115579882.04,
       "rank_by_tvl": 3,
-      "share_of_all_chains_pct": 6.74,
+      "share_of_all_chains_pct": 6.73,
       "source": "defillama"
     },
     "dex_volume": {
@@ -156,59 +156,59 @@
       "top_dexes": [
         {
           "name": "Manifest Trade",
-          "volume_24h_usd": 182634796
-        },
-        {
-          "name": "Orca DEX",
-          "volume_24h_usd": 178429399
+          "volume_24h_usd": 175116249
         },
         {
           "name": "PumpSwap",
           "volume_24h_usd": 170368188
         },
         {
-          "name": "BisonFi",
-          "volume_24h_usd": 127716566
+          "name": "Orca DEX",
+          "volume_24h_usd": 164683112
         },
         {
           "name": "Raydium AMM",
-          "volume_24h_usd": 122336027
+          "volume_24h_usd": 138216955
+        },
+        {
+          "name": "BisonFi",
+          "volume_24h_usd": 127716566
         }
       ],
       "source": "defillama"
     },
     "stablecoins": {
-      "total_usd": 12446040943.55,
+      "total_usd": 12379094612.7,
       "by_peg": {
-        "peggedUSD": 12333297329.94,
-        "peggedEUR": 105697848.43,
-        "peggedJPY": 44.8,
-        "peggedCHF": 1124958.08,
-        "peggedAUD": 260709.7,
-        "peggedSGD": 34397.9,
-        "peggedGBP": 465528.11,
+        "peggedUSD": 12266364019.66,
+        "peggedEUR": 105677533.99,
+        "peggedJPY": 44.57,
+        "peggedCHF": 1125087.89,
+        "peggedAUD": 260410.02,
+        "peggedSGD": 34422.66,
+        "peggedGBP": 466766.2,
         "peggedTRY": 156208.86,
-        "peggedCAD": 72637.47,
+        "peggedCAD": 72650.44,
         "peggedKRW": 0.7,
         "peggedCOP": 4381.32,
         "peggedMXN": 495517.88,
-        "peggedREAL": 127786.77,
-        "peggedZAR": 4107144.46,
-        "peggedNGN": 27074.49,
-        "peggedMYR": 169374.64
+        "peggedREAL": 128972.31,
+        "peggedZAR": 4112459.78,
+        "peggedNGN": 27072.47,
+        "peggedMYR": 169063.97
       },
       "source": "defillama"
     },
     "fees": {
-      "rev_24h_usd": 358884,
+      "rev_24h_usd": 355682,
       "network_fees_24h_usd": 294257,
-      "mev_tips_24h_usd": 64627,
-      "mev_share_of_rev_pct": 18.01,
-      "rev_annualised_usd": 130992660,
+      "mev_tips_24h_usd": 61425,
+      "mev_share_of_rev_pct": 17.27,
+      "rev_annualised_usd": 129823930,
       "mev_breakdown": [
         {
           "name": "Jito MEV Tips",
-          "tips_24h_usd": 58070
+          "tips_24h_usd": 54868
         },
         {
           "name": "Harmonic",
@@ -2366,8 +2366,8 @@
     {
       "metric": "delinquent_pct",
       "severity": "warning",
-      "message": "delinquent_pct is 7.1 (elevated above 5.0)",
-      "value": 7.1,
+      "message": "delinquent_pct is 7.68 (elevated above 5.0)",
+      "value": 7.68,
       "expected": "< 5.0"
     }
   ]

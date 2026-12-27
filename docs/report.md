@@ -1,6 +1,6 @@
 # Solana Ecosystem Report
 
-Generated 2026-12-27 16:56:34 UTC by SolVitals.
+Generated 2026-12-27 21:12:08 UTC by SolVitals.
 
 ## Alerts
 
@@ -10,20 +10,20 @@ Generated 2026-12-27 16:56:34 UTC by SolVitals.
 
 | Metric | Value |
 | --- | --- |
-| Non-vote TPS | 1,840.54 |
-| Total TPS (incl. votes) | 1,840.54 |
+| Non-vote TPS | 2,096.96 |
+| Total TPS (incl. votes) | 2,096.96 |
 | Vote share of transactions | 0.00% |
-| Average slot time | 0.2168 s |
-| Current slot | 486,671,350 |
-| Block height | 464,670,616 |
+| Average slot time | 0.2165 s |
+| Current slot | 486,742,144 |
+| Block height | 464,741,360 |
 
 _Non-vote TPS is the figure that reflects user activity; consensus votes are transactions on Solana and inflate the raw count._
 
 ## Epoch
 
-Epoch **1126** — 55.41% complete (`###########.........`), ~11.6 hours remaining.
+Epoch **1126** — 71.79% complete (`##############......`), ~7.4 hours remaining.
 
-Slot 239,351 of 432,000. Lifetime transaction count: 573,085,123,282.
+Slot 310,144 of 432,000. Lifetime transaction count: 573,117,941,928.
 
 ## Transaction costs and slot timing
 
@@ -34,14 +34,14 @@ Slot 239,351 of 432,000. Lifetime transaction count: 573,085,123,282.
 | 95th percentile | 0 |
 | Slots needing no priority fee | 100.0% |
 | Median total fee (200k CU, 1 sig) | 5e-06 SOL |
-| Measured slot time (`getBlockTime`) | 0.2162 s |
-| Deviation from 0.4s target | -45.95% |
+| Measured slot time (`getBlockTime`) | 0.2172 s |
+| Deviation from 0.4s target | -45.7% |
 
 _Priority fees are per compute unit in micro-lamports. Median total assumes a 200k CU transaction with one signature._
 
 ### Watched account
 
-`TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA` (SPL Token program) — balance 0.3264 SOL, 10 recent signatures, 0 with errors.
+`TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA` (SPL Token program) — balance 0.3264 SOL, 10 recent signatures, 4 with errors.
 
 ## Validators
 
@@ -53,7 +53,7 @@ _Priority fees are per compute unit in micro-lamports. Median total assumes a 20
 | Total active stake | 415,526,976 SOL |
 | Nakamoto coefficient | 18 |
 | Median commission | 5% |
-| Zero-commission validators | 204 |
+| Zero-commission validators | 205 |
 
 _The Nakamoto coefficient is the number of validators that would need to collude to control 33% of stake and halt consensus. Higher is more decentralised._
 
@@ -76,9 +76,9 @@ _The Nakamoto coefficient is the number of validators that would need to collude
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $60.59 (up 0.83%) |
-| Market cap | $36.15B |
-| DeFi TVL | $4.11B |
+| SOL price | $60.46 (up 0.54%) |
+| Market cap | $36.08B |
+| DeFi TVL | $4.13B |
 | TVL rank across chains | 3 |
 | DEX volume (24h) | $908.11M (down 27.10%) |
 | Stablecoin supply | $12.32B |
@@ -87,16 +87,16 @@ _The Nakamoto coefficient is the number of validators that would need to collude
 
 | Component | 24h |
 | --- | --- |
-| **REV (total)** | **$351.47K** |
+| **REV (total)** | **$351.36K** |
 | Network fees | $273.88K |
-| MEV tips (out-of-protocol) | $77.59K (22.08% of REV) |
-| Annualised REV run-rate | $128.29M |
+| MEV tips (out-of-protocol) | $77.47K (22.05% of REV) |
+| Annualised REV run-rate | $128.24M |
 
 _REV is what the **network** captures. It is a different and much smaller figure than fees earned by applications built on Solana, which follow separately -- conflating the two overstates REV by more than 10x._
 
 | MEV source | Tips (24h) |
 | --- | --- |
-| Jito MEV Tips | $69.56K |
+| Jito MEV Tips | $69.45K |
 | Harmonic | $6.88K |
 | bloXroute | $1.15K |
 
@@ -116,7 +116,7 @@ Fees earned by the 430 applications built on Solana -- DEXes, launchpads, wallet
 | pump.fun | $1.01M |
 | Solana | $273.88K |
 | Axiom | $238.92K |
-| Collector Crypt | $158.06K |
+| Collector Crypt | $236.25K |
 
 ## Tokenized assets
 
@@ -146,14 +146,14 @@ Fees earned by the 430 applications built on Solana -- DEXes, launchpads, wallet
 | DEX | Volume (24h) |
 | --- | --- |
 | PumpSwap | $196.41M |
+| Raydium AMM | $91.16M |
 | pump.fun | $82.95M |
-| Raydium AMM | $82.87M |
 | BisonFi | $80.89M |
-| Orca DEX | $60.54M |
+| Orca DEX | $76.35M |
 
 ## Supply
 
-Circulating 596,691,622 SOL of 639,977,908 total (93.24%).
+Circulating 596,691,535 SOL of 639,977,822 total (93.24%).
 
 ## Ecosystem growth (solana.com/data)
 

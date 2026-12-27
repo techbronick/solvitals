@@ -1,11 +1,11 @@
 {
-  "captured_at": "2026-12-27 16:56:34",
+  "captured_at": "2026-12-27 21:12:08",
   "generator": "solvitals/1.0.0",
   "chain": {
     "slot_timing": {
-      "measured_slot_time_secs": 0.2162,
+      "measured_slot_time_secs": 0.2172,
       "target_slot_time_secs": 0.4,
-      "deviation_from_target_pct": -45.95,
+      "deviation_from_target_pct": -45.7,
       "slots_spanned": 5000,
       "method": "getBlockTime"
     },
@@ -13,23 +13,23 @@
       "status": "ok"
     },
     "performance": {
-      "tps_total": 1840.54,
-      "tps_non_vote": 1840.54,
+      "tps_total": 2096.96,
+      "tps_non_vote": 2096.96,
       "vote_share_pct": 0.0,
-      "avg_slot_time_secs": 0.2168,
-      "latest_sample_slot": 486671307,
+      "avg_slot_time_secs": 0.2165,
+      "latest_sample_slot": 486741954,
       "samples_used": 5,
-      "block_height": 464670616,
-      "current_slot": 486671350
+      "block_height": 464741360,
+      "current_slot": 486742144
     },
     "epoch": {
       "epoch": 1126,
-      "slot_index": 239351,
+      "slot_index": 310144,
       "slots_in_epoch": 432000,
-      "progress_pct": 55.41,
-      "eta_hours": 11.6,
-      "eta_basis_slot_secs": 0.2162,
-      "transaction_count": 573085123282
+      "progress_pct": 71.79,
+      "eta_hours": 7.4,
+      "eta_basis_slot_secs": 0.2172,
+      "transaction_count": 573117941928
     },
     "validators": {
       "active_count": 638,
@@ -40,7 +40,7 @@
       "total_active_stake_sol": 415526975.81,
       "nakamoto_coefficient": 18,
       "median_commission": 5,
-      "zero_commission_count": 204,
+      "zero_commission_count": 205,
       "top_validators": [
         {
           "vote_account": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
@@ -105,9 +105,9 @@
       ]
     },
     "supply": {
-      "total_sol": 639977908.05,
-      "circulating_sol": 596691621.75,
-      "non_circulating_sol": 43286286.3,
+      "total_sol": 639977822.0,
+      "circulating_sol": 596691535.33,
+      "non_circulating_sol": 43286286.67,
       "circulating_pct": 93.24
     },
     "transaction_fees": {
@@ -126,9 +126,9 @@
       "label": "SPL Token program",
       "balance_sol": 0.3264,
       "recent_signature_count": 10,
-      "latest_signature": "5UHMB48T2cwkPGeCiFY6i5qfaxZcnkZVUyPtnPqHceMtPeBdjYAqEzDkVV86GL3C1ZpDCFgzauZ8fU2kZD3bXFP6",
-      "latest_block_time": 1798390602,
-      "errors_in_recent": 0
+      "latest_signature": "5fzgU9GBEr2dXAhc6hgbzUeDv2rAQWQhrEUAe7pyLZhDeCCJouwPScMZmqstF7V77g4oCxdxujRbLEzgmrnM5owR",
+      "latest_block_time": 1798405936,
+      "errors_in_recent": 4
     },
     "activity": {
       "error": "no blocks could be sampled"
@@ -136,14 +136,14 @@
   },
   "market": {
     "price": {
-      "usd": 60.59,
-      "change_24h_pct": 0.83,
-      "market_cap_usd": 36151603306.18147,
-      "volume_24h_usd": 966961244.9440043,
+      "usd": 60.46,
+      "change_24h_pct": 0.54,
+      "market_cap_usd": 36082511339.58324,
+      "volume_24h_usd": 1150350520.1236477,
       "source": "coingecko"
     },
     "tvl": {
-      "tvl_usd": 4108126885.28,
+      "tvl_usd": 4127318742.93,
       "rank_by_tvl": 3,
       "share_of_all_chains_pct": 6.68,
       "source": "defillama"
@@ -159,12 +159,12 @@
           "volume_24h_usd": 196410322
         },
         {
-          "name": "pump.fun",
-          "volume_24h_usd": 82953073
+          "name": "Raydium AMM",
+          "volume_24h_usd": 91161759
         },
         {
-          "name": "Raydium AMM",
-          "volume_24h_usd": 82872150
+          "name": "pump.fun",
+          "volume_24h_usd": 82953073
         },
         {
           "name": "BisonFi",
@@ -172,43 +172,43 @@
         },
         {
           "name": "Orca DEX",
-          "volume_24h_usd": 60543058
+          "volume_24h_usd": 76348693
         }
       ],
       "source": "defillama"
     },
     "stablecoins": {
-      "total_usd": 12319424528.93,
+      "total_usd": 12323127276.09,
       "by_peg": {
-        "peggedUSD": 12209692354.08,
-        "peggedEUR": 102683041.31,
-        "peggedJPY": 43.51,
-        "peggedCHF": 1126470.81,
-        "peggedAUD": 260421.13,
-        "peggedSGD": 34414.37,
-        "peggedGBP": 464640.63,
-        "peggedTRY": 152759.94,
-        "peggedCAD": 72577.76,
+        "peggedUSD": 12213343418.25,
+        "peggedEUR": 102718710.3,
+        "peggedJPY": 43.55,
+        "peggedCHF": 1125093.12,
+        "peggedAUD": 260552.32,
+        "peggedSGD": 34414.29,
+        "peggedGBP": 464733.49,
+        "peggedTRY": 156309.56,
+        "peggedCAD": 72520.03,
         "peggedKRW": 0.7,
         "peggedCOP": 4376.77,
         "peggedMXN": 499004.87,
-        "peggedREAL": 120644.07,
-        "peggedZAR": 4104383.39,
-        "peggedNGN": 40413.44,
-        "peggedMYR": 168982.16
+        "peggedREAL": 123175.4,
+        "peggedZAR": 4115646.91,
+        "peggedNGN": 40413.01,
+        "peggedMYR": 168863.53
       },
       "source": "defillama"
     },
     "fees": {
-      "rev_24h_usd": 351468,
+      "rev_24h_usd": 351356,
       "network_fees_24h_usd": 273881,
-      "mev_tips_24h_usd": 77587,
-      "mev_share_of_rev_pct": 22.08,
-      "rev_annualised_usd": 128285820,
+      "mev_tips_24h_usd": 77475,
+      "mev_share_of_rev_pct": 22.05,
+      "rev_annualised_usd": 128244940,
       "mev_breakdown": [
         {
           "name": "Jito MEV Tips",
-          "tips_24h_usd": 69559
+          "tips_24h_usd": 69447
         },
         {
           "name": "Harmonic",
@@ -243,7 +243,7 @@
         },
         {
           "name": "Collector Crypt",
-          "fees_24h_usd": 158063
+          "fees_24h_usd": 236246
         }
       ],
       "note": "REV = network fees (DeFiLlama 'Chain' category) + out-of-protocol MEV tips ('MEV' category). app_fees is the separate, much larger figure for fees earned by applications on Solana.",

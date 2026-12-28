@@ -1,29 +1,29 @@
 # Solana Ecosystem Report
 
-Generated 2026-12-28 01:01:02 UTC by SolVitals.
+Generated 2026-12-28 08:00:27 UTC by SolVitals.
 
 ## Alerts
 
-- [WARNING] **delinquent_pct** — delinquent_pct is 7.67 (elevated above 5.0)
+- [WARNING] **delinquent_pct** — delinquent_pct is 7.94 (elevated above 5.0)
 
 ## Network Performance
 
 | Metric | Value |
 | --- | --- |
-| Non-vote TPS | 1,728.60 |
-| Total TPS (incl. votes) | 1,728.60 |
+| Non-vote TPS | 1,820.06 |
+| Total TPS (incl. votes) | 1,820.06 |
 | Vote share of transactions | 0.00% |
-| Average slot time | 0.2168 s |
-| Current slot | 486,805,657 |
-| Block height | 464,804,850 |
+| Average slot time | 0.2155 s |
+| Current slot | 486,922,057 |
+| Block height | 464,921,173 |
 
 _Non-vote TPS is the figure that reflects user activity; consensus votes are transactions on Solana and inflate the raw count._
 
 ## Epoch
 
-Epoch **1126** — 86.5% complete (`#################...`), ~3.5 hours remaining.
+Epoch **1127** — 13.44% complete (`###.................`), ~22.4 hours remaining.
 
-Slot 373,659 of 432,000. Lifetime transaction count: 573,142,858,027.
+Slot 58,059 of 432,000. Lifetime transaction count: 573,193,422,091.
 
 ## Transaction costs and slot timing
 
@@ -34,26 +34,26 @@ Slot 373,659 of 432,000. Lifetime transaction count: 573,142,858,027.
 | 95th percentile | 0 |
 | Slots needing no priority fee | 100.0% |
 | Median total fee (200k CU, 1 sig) | 5e-06 SOL |
-| Measured slot time (`getBlockTime`) | 0.2166 s |
-| Deviation from 0.4s target | -45.85% |
+| Measured slot time (`getBlockTime`) | 0.2154 s |
+| Deviation from 0.4s target | -46.15% |
 
 _Priority fees are per compute unit in micro-lamports. Median total assumes a 200k CU transaction with one signature._
 
 ### Watched account
 
-`TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA` (SPL Token program) — balance 0.3264 SOL, 10 recent signatures, 9 with errors.
+`TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA` (SPL Token program) — balance 0.3264 SOL, 10 recent signatures, 3 with errors.
 
 ## Validators
 
 | Metric | Value |
 | --- | --- |
 | Active validators | 638 |
-| Delinquent validators | 53 (7.67%) |
-| Stake held by delinquents | 238,483 SOL (0.057%) |
-| Total active stake | 415,526,976 SOL |
+| Delinquent validators | 55 (7.94%) |
+| Stake held by delinquents | 238,889 SOL (0.057%) |
+| Total active stake | 416,555,187 SOL |
 | Nakamoto coefficient | 18 |
 | Median commission | 5% |
-| Zero-commission validators | 205 |
+| Zero-commission validators | 206 |
 
 _The Nakamoto coefficient is the number of validators that would need to collude to control 33% of stake and halt consensus. Higher is more decentralised._
 
@@ -61,33 +61,68 @@ _The Nakamoto coefficient is the number of validators that would need to collude
 
 | # | Vote account | Stake (SOL) | Share | Commission |
 | --- | --- | --- | --- | --- |
-| 1 | `CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1` | 17,221,211 | 4.144% | 7% |
-| 2 | `he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk` | 16,295,510 | 3.922% | 0% |
-| 3 | `3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g` | 11,154,319 | 2.684% | 0% |
-| 4 | `51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm` | 10,445,423 | 2.514% | 10% |
-| 5 | `8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD` | 9,884,768 | 2.379% | 0% |
-| 6 | `26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx` | 9,065,285 | 2.182% | 7% |
-| 7 | `CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb` | 8,966,481 | 2.158% | 5% |
-| 8 | `9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF` | 8,154,256 | 1.962% | 7% |
-| 9 | `DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a` | 6,950,403 | 1.673% | 0% |
-| 10 | `DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m` | 6,600,848 | 1.589% | 5% |
+| 1 | `CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1` | 17,230,478 | 4.136% | 7% |
+| 2 | `he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk` | 16,299,722 | 3.913% | 0% |
+| 3 | `3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g` | 11,346,919 | 2.724% | 0% |
+| 4 | `51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm` | 10,451,857 | 2.509% | 10% |
+| 5 | `8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD` | 9,886,366 | 2.373% | 0% |
+| 6 | `26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx` | 9,169,867 | 2.201% | 7% |
+| 7 | `CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb` | 8,970,865 | 2.154% | 5% |
+| 8 | `9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF` | 8,156,652 | 1.958% | 7% |
+| 9 | `DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a` | 6,950,995 | 1.669% | 0% |
+| 10 | `DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m` | 6,606,114 | 1.586% | 5% |
 
 ## Economics
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $59.77 (up 0.05%) |
-| Market cap | $35.66B |
-| DeFi TVL | $4.11B |
+| SOL price | $58.44 (down 2.96%) |
+| Market cap | $34.88B |
+| DeFi TVL | $4.06B |
 | TVL rank across chains | 3 |
-| DEX volume (24h) | $860.12M (down 5.28%) |
-| Stablecoin supply | $12.35B |
+| DEX volume (24h) | $767.68M (down 15.46%) |
+| Stablecoin supply | $12.41B |
+
+### Real Economic Value (REV)
+
+| Component | 24h |
+| --- | --- |
+| **REV (total)** | **$334.73K** |
+| Network fees | $256.56K |
+| MEV tips (out-of-protocol) | $78.17K (23.35% of REV) |
+| Annualised REV run-rate | $122.18M |
+
+_REV is what the **network** captures. It is a different and much smaller figure than fees earned by applications built on Solana, which follow separately -- conflating the two overstates REV by more than 10x._
+
+| MEV source | Tips (24h) |
+| --- | --- |
+| Jito MEV Tips | $70.85K |
+| Harmonic | $6.03K |
+| bloXroute | $1.29K |
+
+### Application fees (distinct from REV)
+
+Fees earned by the 430 applications built on Solana -- DEXes, launchpads, wallets and bots. Economically interesting, but not network revenue.
+
+| Window | Application fees |
+| --- | --- |
+| 24 hours | $5.04M (down 4.66%) |
+| 7 days | $38.43M |
+| 30 days | $187.32M |
+
+| Top fee-earning app | Fees (24h) |
+| --- | --- |
+| pump.fun | $903.57K |
+| PumpSwap | $837.24K |
+| Solana | $256.56K |
+| Axiom | $238.92K |
+| Collector Crypt | $238.31K |
 
 ## Tokenized assets
 
 | Metric | Value |
 | --- | --- |
-| Total tokenized RWA | $323.49M |
+| Total tokenized RWA | $323.48M |
 | Tokenized equities | $0 (0.0% of RWA) |
 | RWA protocols on Solana | 10 |
 
@@ -95,14 +130,14 @@ _The Nakamoto coefficient is the number of validators that would need to collude
 
 | Protocol | Value | Category |
 | --- | --- | --- |
-| Huma | $286.74M | RWA |
+| Huma | $286.75M | RWA |
 | Ethena USDtb | $30.29M | RWA |
 | Exceed Finance exUSDC | $2.46M | RWA |
-| Mansory | $2.25M | RWA |
-| Byzanlink RWA Markets | $964.71K | RWA |
-| Solayer USD | $623.59K | RWA |
-| International Stable Currency | $73.83K | RWA |
-| Credible Finance | $70.73K | RWA |
+| Mansory | $2.24M | RWA |
+| Byzanlink RWA Markets | $964.68K | RWA |
+| Solayer USD | $621.73K | RWA |
+| International Stable Currency | $74.13K | RWA |
+| Credible Finance | $70.74K | RWA |
 | TruCore | $11.27K | RWA |
 | Credix | $1 | RWA |
 
@@ -110,15 +145,15 @@ _The Nakamoto coefficient is the number of validators that would need to collude
 
 | DEX | Volume (24h) |
 | --- | --- |
-| PumpSwap | $196.41M |
-| Orca DEX | $100.51M |
-| Raydium AMM | $96.42M |
+| Orca DEX | $128.44M |
+| Raydium AMM | $103.35M |
+| PumpSwap | $99.53M |
 | pump.fun | $82.95M |
 | BisonFi | $80.89M |
 
 ## Supply
 
-Circulating 596,691,467 SOL of 639,977,754 total (93.24%).
+Circulating 596,746,581 SOL of 640,038,192 total (93.24%).
 
 ## Ecosystem growth (solana.com/data)
 
@@ -149,10 +184,10 @@ The same metric is published by multiple providers with different methodologies.
 
 ## Announcements from key accounts
 
-- **@solana** — https://t.co/RNJvofvcAt [(link)](https://x.com/solana/status/2136069407277219889)
-- **@solana** — Targeting February @Solana will enable post quantum signatures on mainnet. You can already try it on edgenet today! All you need to know. https://t.co/ChczGIFjC9 [(link)](https://x.com/solana/status/2136047559965589939)
-- **@solana** — Solana apps out-earned every other chain in 10 of 11 months of 2026. The full year, measured by @birdeye_data 👇 https://t.co/Fkzl9qKiu3 [(link)](https://x.com/solana/status/2135836355255325036)
-- **@solana** — https://t.co/PeIkLZXDCV [(link)](https://x.com/solana/status/2135737677286957202)
+- **@solana** — See you at the MTN. 🏔️ [(link)](https://x.com/solana/status/2137428081942118811)
+- **@solana** — The holidays are in full swing, and MTN time is coming. Rest up: 2027 is going to be a big year. Start it off right with a nonstop month of action packed hustle. 14,000 square feet. Founders, engineers, investors, and more. 28 days straigh… [(link)](https://x.com/solana/status/2137244750088429621)
+- **@solana** — 2 years worth of pop ups. 2 years worth of building the culture. were you there? (@cryptofan_boy15 said drop photo proof or it didn’t happen) https://t.co/CQD18Jgb7i [(link)](https://x.com/solana/status/2137226461022974324)
+- **@solana** — Last Christmas, 98K wallets held tokenized stocks on Solana. This Christmas, 2.4M do. US healthcare real estate went live onchain, and a decentralized VPN network with 2.2M+ users voted to migrate to Solana. For the final time in 2026, her… [(link)](https://x.com/solana/status/2137219216835326169)
 - **@solanalabs** — Give the gift of Solana Seeker this holiday szn 🎁 Seeker is 50% off for a limited time December 17 to January 1 https://t.co/UNjxVcTsRR https://t.co/8B69gMWTsR [(link)](https://x.com/solanalabs/status/2133637624112017644)
 - **@solanalabs** — 1,850+ apps in the Solana dApp Store. Where do you start? Next time you're seeking, take a look at Apps for You in Seed Vault Wallet. You might find your next favorite app there. Here's what happened on Seeker this month 👇 Headline News 📰 … [(link)](https://x.com/solanalabs/status/2133246920563007584)
 - **@solanalabs** — Introducing @leapxyz, a Solana Labs Company. Built by the team behind Dialect and integrated with the best of the Solana ecosystem. Available now in early access 👇 [(link)](https://x.com/solanalabs/status/2118389929894084864)
@@ -183,7 +218,7 @@ _Announcements only; replies and retweets filtered. The endpoint rate-limits int
 | Implemented | 1 |
 | Stagnant | 1 |
 
-**Cluster versions:** mainnet `4.5.1` · testnet `4.5.0` · devnet `4.5.0`
+**Cluster versions:** mainnet `4.5.2` · testnet `4.5.0` · devnet `4.5.2`
 
 _Clusters are running different versions, which is itself a rollout-in-progress signal._
 

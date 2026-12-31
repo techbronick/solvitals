@@ -1,6 +1,6 @@
 # Solana Ecosystem Report
 
-Generated 2026-12-31 11:42:59 UTC by SolVitals.
+Generated 2026-12-31 19:00:41 UTC by SolVitals.
 
 ## Alerts
 
@@ -10,20 +10,20 @@ Generated 2026-12-31 11:42:59 UTC by SolVitals.
 
 | Metric | Value |
 | --- | --- |
-| Non-vote TPS | 2,217.00 |
-| Total TPS (incl. votes) | 2,217.00 |
+| Non-vote TPS | 2,487.41 |
+| Total TPS (incl. votes) | 2,487.41 |
 | Vote share of transactions | 0.00% |
-| Average slot time | 0.2147 s |
-| Current slot | 488,181,154 |
-| Block height | 466,179,792 |
+| Average slot time | 0.2152 s |
+| Current slot | 488,302,519 |
+| Block height | 466,301,111 |
 
 _Non-vote TPS is the figure that reflects user activity; consensus votes are transactions on Solana and inflate the raw count._
 
 ## Epoch
 
-Epoch **1130** — 4.9% complete (`#...................`), ~24.6 hours remaining.
+Epoch **1130** — 32.99% complete (`#######.............`), ~17.4 hours remaining.
 
-Slot 21,155 of 432,000. Lifetime transaction count: 573,825,307,508.
+Slot 142,519 of 432,000. Lifetime transaction count: 573,895,948,396.
 
 ## Transaction costs and slot timing
 
@@ -34,8 +34,8 @@ Slot 21,155 of 432,000. Lifetime transaction count: 573,825,307,508.
 | 95th percentile | 0 |
 | Slots needing no priority fee | 100.0% |
 | Median total fee (200k CU, 1 sig) | 5e-06 SOL |
-| Measured slot time (`getBlockTime`) | 0.2156 s |
-| Deviation from 0.4s target | -46.1% |
+| Measured slot time (`getBlockTime`) | 0.2166 s |
+| Deviation from 0.4s target | -45.85% |
 
 _Priority fees are per compute unit in micro-lamports. Median total assumes a 200k CU transaction with one signature._
 
@@ -76,27 +76,27 @@ _The Nakamoto coefficient is the number of validators that would need to collude
 
 | Metric | Value |
 | --- | --- |
-| SOL price | $61.19 (up 1.00%) |
-| Market cap | $36.52B |
-| DeFi TVL | $3.91B |
-| TVL rank across chains | 4 |
+| SOL price | $59.19 (up 0.86%) |
+| Market cap | $35.33B |
+| DeFi TVL | $4.11B |
+| TVL rank across chains | 3 |
 | DEX volume (24h) | $1.25B (up 9.65%) |
-| Stablecoin supply | $12.11B |
+| Stablecoin supply | $12.40B |
 
 ### Real Economic Value (REV)
 
 | Component | 24h |
 | --- | --- |
-| **REV (total)** | **$446.99K** |
+| **REV (total)** | **$446.91K** |
 | Network fees | $350.55K |
-| MEV tips (out-of-protocol) | $96.44K (21.58% of REV) |
-| Annualised REV run-rate | $163.15M |
+| MEV tips (out-of-protocol) | $96.36K (21.56% of REV) |
+| Annualised REV run-rate | $163.12M |
 
 _REV is what the **network** captures. It is a different and much smaller figure than fees earned by applications built on Solana, which follow separately -- conflating the two overstates REV by more than 10x._
 
 | MEV source | Tips (24h) |
 | --- | --- |
-| Jito MEV Tips | $87.42K |
+| Jito MEV Tips | $87.34K |
 | Harmonic | $7.49K |
 | bloXroute | $1.54K |
 
@@ -106,23 +106,23 @@ Fees earned by the 432 applications built on Solana -- DEXes, launchpads, wallet
 
 | Window | Application fees |
 | --- | --- |
-| 24 hours | $6.16M (down 2.17%) |
-| 7 days | $39.35M |
-| 30 days | $188.11M |
+| 24 hours | $6.16M (down 2.08%) |
+| 7 days | $39.39M |
+| 30 days | $188.23M |
 
 | Top fee-earning app | Fees (24h) |
 | --- | --- |
 | PumpSwap | $1.23M |
 | pump.fun | $1.13M |
 | Solana | $350.55K |
+| Collector Crypt | $288.83K |
 | Axiom | $283.22K |
-| Meteora DLMM | $232.85K |
 
 ## Tokenized assets
 
 | Metric | Value |
 | --- | --- |
-| Total tokenized RWA | $324.07M |
+| Total tokenized RWA | $325.83M |
 | Tokenized equities | $0 (0.0% of RWA) |
 | RWA protocols on Solana | 9 |
 
@@ -130,13 +130,13 @@ Fees earned by the 432 applications built on Solana -- DEXes, launchpads, wallet
 
 | Protocol | Value | Category |
 | --- | --- | --- |
-| Huma | $287.10M | RWA |
-| Ethena USDtb | $30.30M | RWA |
+| Huma | $288.87M | RWA |
+| Ethena USDtb | $30.31M | RWA |
 | Exceed Finance exUSDC | $2.94M | RWA |
 | Mansory | $2.25M | RWA |
-| Byzanlink RWA Markets | $964.78K | RWA |
-| Solayer USD | $435.44K | RWA |
-| Credible Finance | $62.17K | RWA |
+| Byzanlink RWA Markets | $964.75K | RWA |
+| Solayer USD | $435.40K | RWA |
+| Credible Finance | $52.17K | RWA |
 | TruCore | $11.27K | RWA |
 | Credix | $1 | RWA |
 
@@ -144,15 +144,15 @@ Fees earned by the 432 applications built on Solana -- DEXes, launchpads, wallet
 
 | DEX | Volume (24h) |
 | --- | --- |
-| Orca DEX | $178.96M |
+| Orca DEX | $207.70M |
+| Raydium AMM | $158.71M |
 | PumpSwap | $150.84M |
-| Raydium AMM | $142.64M |
 | BisonFi | $131.80M |
-| pump.fun | $101.11M |
+| Manifest Trade | $122.78M |
 
 ## Supply
 
-Circulating 596,906,652 SOL of 640,218,291 total (93.23%).
+Circulating 596,906,323 SOL of 640,218,106 total (93.23%).
 
 ## Ecosystem growth (solana.com/data)
 
@@ -183,10 +183,10 @@ The same metric is published by multiple providers with different methodologies.
 
 ## Announcements from key accounts
 
-- **@solana** — The BAXUS vending machine is now in the app. Discovery in your pocket, calls for Champagne. 🍾 We’ve restocked Champagne Prestige for New Year’s Eve. Update the BAXUS app and tap Pull. https://t.co/eiVlMhS3Uw https://t.co/fKrNsAh3IG [(link)](https://x.com/solana/status/2138382243680694497)
-- **@solana** — USDv has officially crossed $10,000,000 in circulation. We built USDv around a simple belief. Your dollars should earn wherever they go. In your wallet. In a liquidity pool. On an order book. Always a dollar. Always earning. Built on @sola… [(link)](https://x.com/solana/status/2138352996975345870)
-- **@solana** — Sunrise-listed assets traded over $67M on @Solana during Christmas Day. 🎄 See you in the new year. https://t.co/qgJ1KWrSla [(link)](https://x.com/solana/status/2138328946722955605)
-- **@solana** — Five years in, running at full speed. The 2026 Network Health Report is now available: https://t.co/0JyEkhymYn https://t.co/E5YWbaKh3f [(link)](https://x.com/solana/status/2137875212217856475)
+- **@solana** — this morning world crossed $100M in volume here's your 2026 wrapped happy new year world 🥂 higher https://t.co/uIPP88qdpU [(link)](https://x.com/solana/status/2138690809499394410)
+- **@solana** — 我把 2026 年的最后一个镜头，留给了 Solana。 这是一个关于速度、边界和未来的故事。 🎬《我眼里的 @Solana 2026》 Hello, 2027. Hello, Solana. https://t.co/r0n82IsFpj [(link)](https://x.com/solana/status/2138664523448131647)
+- **@solana** — 2026 was magical, thank you! see you in 2027 https://t.co/rMrustFYPp [(link)](https://x.com/solana/status/2138664371660231065)
+- **@solana** — Everyone building on Solana made 2026. Thank you. https://t.co/H28O3TD3Zg [(link)](https://x.com/solana/status/2138606114782761138)
 - **@solanalabs** — Give the gift of Solana Seeker this holiday szn 🎁 Seeker is 50% off for a limited time December 17 to January 1 https://t.co/UNjxVcTsRR https://t.co/8B69gMWTsR [(link)](https://x.com/solanalabs/status/2133637624112017644)
 - **@solanalabs** — 1,850+ apps in the Solana dApp Store. Where do you start? Next time you're seeking, take a look at Apps for You in Seed Vault Wallet. You might find your next favorite app there. Here's what happened on Seeker this month 👇 Headline News 📰 … [(link)](https://x.com/solanalabs/status/2133246920563007584)
 - **@solanalabs** — Introducing @leapxyz, a Solana Labs Company. Built by the team behind Dialect and integrated with the best of the Solana ecosystem. Available now in early access 👇 [(link)](https://x.com/solanalabs/status/2118389929894084864)
